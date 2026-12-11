@@ -1,0 +1,79 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "SARAY",
+  "updated_at_utc": "2026-12-07T04:10:49Z",
+  "entries": [
+    {
+      "year_start": -10000,
+      "year_end": -600,
+      "adm1": "unattested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-state Palaeolithic, Jeitun/Kelteminar Neolithic, BMAC/Andronovo Bronze Age, and early nomadic Iron Age horizons across Central Asia and Afghanistan lack attested sub-administrative divisions prior to Achaemenid satrapal administration."
+    },
+    {
+      "year_start": -500,
+      "year_end": 650,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Achaemenid satrapies, Seleucid/Greco-Bactrian eparchies, Kushan/Sasanian provinces, and Saka/Kangju steppe domains attested at ADM1 from Barrington/Tarn/Briant/HGIS plates; local districts lack primary boundary geometry."
+    },
+    {
+      "year_start": 651,
+      "year_end": 999,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Tang Anxi/Beiting protectorates (CHGIS 741 CE), Abbasid/Samanid Khurasan & Transoxiana provinces (Al-Muqaddasi 985 CE), and Oghuz/Kimek steppe domains attested at ADM1."
+    },
+    {
+      "year_start": 1000,
+      "year_end": 1709,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Al-Muqaddasi rustaqs/provinces, Qarakhanid/Khwarazmian/Chagatai/Timurid uluses, early Kazakh Juzes, and Mughal Kabul/Qandahar subahs attested at ADM1; lower districts lack complete contemporaneous cartography."
+    },
+    {
+      "year_start": 1710,
+      "year_end": 1866,
+      "adm1": "attested",
+      "adm2": "attested_partial",
+      "adm3": "unattested",
+      "reason": "Kazakh Three Juzes + Bukey Horde, Kokand, Bukhara, Khiva, and Durrani/Barakzai Afghan provinces attested at ADM1; Kokand/Bukhara/Khiva/Afghan Turkestan bekstvos & vilayats attested at ADM2 from Bregel (2003), Becker (1968), and Lee (1996); nomadic Kazakh steppe and early Afghanistan districts lack ADM2/ADM3 polygons."
+    },
+    {
+      "year_start": 1867,
+      "year_end": 1924,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "Russian Turkestan & Steppe General-Governorate oblasts (Imperiia 1897 HGIS) + Bukhara/Khiva/Afghanistan provinces at ADM1; 45 Russian Empire uezds (georeferenced Wikimedia 1897 SVG clipped to Imperiia 1897 oblasts with exact 1897 Census totals) plus Bukhara beks & Khiva bekstvos at ADM2; rural volosti (ADM3) lack complete vector boundaries."
+    },
+    {
+      "year_start": 1925,
+      "year_end": 1944,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Early Soviet National Delimitation SSRs, ASSRs, AOs, and okrugs (Kazakh, Uzbek, Turkmen, Kirghiz, Tajik, Karakalpak) plus Afghan provinces attested at ADM1; frequent 1925-1944 okrug/raion boundary reorganisations preclude complete ADM2/ADM3 vector reconstruction."
+    },
+    {
+      "year_start": 1945,
+      "year_end": 1991,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Full Soviet Central Asia ADM1 hierarchy (republic oblasts, ASSRs, AOs, RRP, republican cities across KAZ/UZB/TKM/KGZ/TJK plus Afghan provinces) attested from USSR 1939/1959/1970/1979/1989 censuses and Afghan 1946/1979 estimates; historical 1945-1991 Soviet raion (ADM2) and selsoviet (ADM3) polygon GIS is unavailable (modern 2022/2023 GADM4.1/geoBoundaries and post-2004 Afghan districts are not back-projected)."
+    },
+    {
+      "year_start": 1992,
+      "year_end": 2026,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested_partial",
+      "reason": "Complete ADM1 (77-85 regions/provinces) & post-Soviet ADM2 across KAZ, UZB, TKM, KGZ, TJK (1992-2026) and Afghanistan (398 districts attested 2004-2026) with Bureau of National Statistics, Stat.uz, NSC KGZ, TajStat, and NSIA Afghanistan populations. Attested ADM3 covers 1,497 polygons across KGZ aiyl aimaks (NSC/HDX COD-AB + 2009/2022 census), KAZ rural okrugs (OSM + 1999/2009/2021 census), UZB mahallas/QFYs (OSM partial), and TJK jamoats (OSM 29 named jamoats; GADM4.1 TJK_3 excluded due to 360 unnamed 'n.a.' features). Turkmenistan and Afghanistan have no comprehensive public ADM3 boundary GIS; KGZ high-mountain uninhabited state parcels lack aiyl aimak names."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-21T07:08:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_scythian_saka_and_classical_oasis_states_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Albers vector map of 9 Scythian-Saka and Classical Oasis catchments with 917 catalogued sites: callouts for Samarkand, Bukhara, Merv, Old Nisa, Old Termez, Kunya-Urgench and Tashkent stay inside frame with zero label overlap and clean non-truncated bottom legend."
+    },
+    {
+      "file": "fig2_scythian_saka_and_classical_oasis_states_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A demographic curve climbing from 1,45M (1000BC) to a Kushan-Kangju peak of 3,75M (200AD) before dipping to 3,35M (350AD) and recovering to 3,55M (500AD), alongside Panel B 500AD shares led by Sogdiana Core (745,5k) and Dayuan & Kangju (603,5k)."
+    },
+    {
+      "file": "fig3_scythian_saka_and_classical_oasis_states_density.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A Classical Kushan-Kangju continuous kriged intensity surface resolving dense oasis belts along the Zeravshan, Surkhandarya, Ferghana and Murgab fans, paired with Panel B regional density bars cleanly formatted in inhabitants per km2."
+    },
+    {
+      "file": "fig4_scythian_saka_and_classical_oasis_states_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A rank-size curve across 917 Iron Age and Classical oasis sites and Panel B leading settlements anchored by Merv, Samarkand, Old Termez, Bukhara, Old Nisa, Kanka and Erkurgan with clear semantic labels and zero spine bleed."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

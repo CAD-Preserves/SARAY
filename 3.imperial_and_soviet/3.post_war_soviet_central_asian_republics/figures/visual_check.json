@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-21T07:08:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_post_war_soviet_central_asian_republics_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Albers vector map of 48 Soviet Admin-1 oblasts grouped across all five Central Asian SSRs with 3.605 cleaned settlements, Virgin Lands steppe towns and industrial mining centres cleanly plotted inside bounds."
+    },
+    {
+      "file": "fig2_post_war_soviet_central_asian_republics_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A post-war Soviet population surge from 16,95M (1945AD) across the 1959, 1970, 1979 and 1989 All-Union censuses to 50,94M (1991AD), alongside Panel B 1991AD five-republic bars led by Uzbekistan and Kazakhstan."
+    },
+    {
+      "file": "fig3_post_war_soviet_central_asian_republics_density.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A 1989AD Soviet census population surface resolving dense Ferghana, Tashkent, Zeravshan, Vakhsh and Virgin Lands belts alongside Panel B republic mean densities per km2."
+    },
+    {
+      "file": "fig4_post_war_soviet_central_asian_republics_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected updated Panel A rank-size curve (n=3.605, Zipf alpha=1,29, R2=0,98) and Panel B authentic 1989 Soviet Census top 12 cities: Tashkent (2,12M), Almaty (1,13M), Karaganda (613,8k), Bishkek (610,6k), Dushanbe (595,8k), Samarkand (476,9k), Ashgabat (438,5k), Shymkent (393k), Semey (344,7k), Pavlodar (342,5k), Oskemen (332,9k) and Taraz (312,3k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

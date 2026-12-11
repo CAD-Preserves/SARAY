@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-21T07:08:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_russian_conquest_imperial_turkestan_and_steppe_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected updated Albers vector map of 9 Imperial oblasts and 2 protectorates (n=1.238 cleaned settlements, zero urban boroughs): crisp callouts locate Tashkent, Kokand, Bukhara, Samarkand, Andijan, Khujand and Oral over authentic 1897 borders."
+    },
+    {
+      "file": "fig2_russian_conquest_imperial_turkestan_and_steppe_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A Imperial population curve expanding from 9,15M (1865AD) through the 1897 Census anchor (11,19M) to 14,35M (1916AD) before the Urkun uprising dip to 13,95M (1917AD), alongside Panel B 1917AD oblast and protectorate shares."
+    },
+    {
+      "file": "fig3_russian_conquest_imperial_turkestan_and_steppe_density.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A 1900AD Imperial population surface highlighting Ferghana, Samarkand, Tashkent and northern steppe settler corridors, paired with Panel B oblast density bars cleanly formatted in European decimals."
+    },
+    {
+      "file": "fig4_russian_conquest_imperial_turkestan_and_steppe_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected updated Panel A rank-size curve (n=1.238, Zipf alpha=1,05, R2=0,91) and Panel B authentic 1897 Census top 12 cities: Tashkent (155,7k), Kokand (81,4k), Bukhara (75k), Namangan (62k), Samarkand (55,1k), Andijan (47,6k), Margilan (36,5k), Oral (36,5k), Osh (34,2k), Khujand (30,1k), Semey (26,2k) and Almaty (22,7k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

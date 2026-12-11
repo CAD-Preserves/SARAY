@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:28:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_durrani_barakzai_afghanistan_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Full-bleed light vector basemap with crisp Amu Darya, Helmand, and Hari Rud hydrography displaying five pastel Afghan regions (1747AD to 1919AD, n=1.248), seven unoccluded boxed callouts (Herat, Maimana, Mazar-i-Sharif, Tashkurghan, Kabul, Bagrami, Kandahar), and a crisp five-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_durrani_barakzai_afghanistan_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left panel charts aggregate Afghan population growing smoothly from ~3,25M in 1747AD to ~6,28M in 1919AD within a clean blue uncertainty envelope; right bars rank 1919AD units from Kabul and Eastern (2,05M) and Kandahar and Helmand (1,35M) down to Hazarajat and Central (580k) with European decimal formatting.",
+      "approved": true
+    },
+    {
+      "file": "fig3_durrani_barakzai_afghanistan_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Barakzai Benchmark (1850AD) viridis grid with semantic log colorbar (10 to 1k per 5' cell) delineates dense Kabul, Balkh, and Herat river valleys against sparse southern deserts; right teal bars rank 1919AD mean density from Kabul and Eastern (15,2) and Afghan Turkestan (11,3) down to Hazarajat and Central (5,3) per km².",
+      "approved": true
+    },
+    {
+      "file": "fig4_durrani_barakzai_afghanistan_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left rank-size plot (n=1.248) follows a smooth, steadily declining Zipf trajectory (α = 1,18, R² = 0,95) with zero flat horizontal shelves and clear semantic log ticks (1 to 1k; 100 to 100k); right Top-12 orange bars rank settlements from Kabul (83,2k), Kandahar (62,4k), and Herat (52,8k) down to Andkhoy (14,7k) and Sheberghan (14,3k).",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "domain": "sites_saray_central_asia",
+  "verified_at_utc": "2026-12-05T13:01:00Z",
+  "sources_summary": "100% regional/national & scholarly archaeological registers (UCL CAAL 22,454, Uzbekistan Cabinet Res. 846 6,156, Published Excavations Atlas 2,642, POLARIS IA RAS frontier 2,384, ArchAtlas 2,317, Pleiades 1,613, c14/p3k14c/NERD 1,346, AADR v66 885, Al-Thurayya 827, JADE Xinjiang frontier 768, Kazakhstan Adilet Order 88 185); 0% OSM, 0% Wikidata.",
+  "frontier_harmonisation_note": "SarayPolarisFrontierHarmoniser.D_harmoniseAllRasters (Round 3: DEFAULT_SCREENING_LENGTH_PX=18, universal zone-mass conservation in R2/R3 and 1.kriged_rasters) verified across 50 pre-1926 years against calibrated POLARIS R3 frontier densities (1900 AD median |delta log10| = 0,0528, median signed = -0,0201); 1850 AD sum = 7,15M and 1900 AD sum = 9,47M (NW Kazakhstan 0,20M vs Ferghana-Zarafshan 1,25M); Stage E Mosaic (R2/R3/R4) and Velkscala (2000BC-2025AD) regenerated cleanly.",
+  "inspected_sheets": [
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Mid-period Kushan/Kangju/Wusun kriged surface (audit min_hp15_mean=0,2198, min_dx_mean=0,1468) and 1000 AD benchmark align along Ferghana, Zarafshan, Amu Darya, Syr Darya, Murghab, Kopet Dag, and Zhetysu corridors; masking empty hyper-arid desert cells to 0 using documented_site_pixels.json and documented_settlements.json while keeping 2.population_rasters smooth with floor_soft=5e-4 eliminates both 6-px honeycomb circles and Kazakh steppe bullseyes."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Late-period Mongol/Chagatai/Timurid kriged surface and 900 AD benchmark resolve Samarkand-Bukhara, Khwarazm, Merv, Ferghana, Otrar-Sauran, and Zhetysu oases cleanly with zero Betpak-Dala 45,8 N line, zero Ustyurt cutout, and zero desert-rim bullseye craters (max_unhab_leak_ratio=0, max_anisotropy=1,1434)."
+    },
+    {
+      "file": "all_9_horizons_audit.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "All 9 SARAY chronological horizons (H1 Epipalaeolithic-Neolithic through H9 Uzbek Khanates & Kazakh Zhuzes) display organic Karakum/Kyzylkum/Ustyurt carrying-capacity gradients, coherent oasis corridors, zero 6-px desert Voronoi centroid honeycomb rings, and zero sub_iso or Kazakhstan-Uzbekistan border discontinuities."
+    },
+    {
+      "file": "saray_polaris_frontier_mosaic.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Regenerated 9-panel Stage E R2/R3/R4 mosaic (2000 BC to 1900 AD) demonstrates continuous Kazakhstan-Russia POLARIS-SARAY steppe blending across 49,5-56,5 N, 48-60,5 E (eliminating the Ural/Trans-Ural salient cliff) with faithful oasis dominance in Ferghana-Zarafshan/Khwarazm at 1900 AD and zero Betpak-Dala 45,8 N or Ustyurt L-shaped artefacts."
+    },
+    {
+      "file": "06_velkscala_saray_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Regenerated 4-panel Velkscala verification (2000 BC, 1200 AD, 1900 AD rural, 2025 AD total) shows continuous transboundary blending along Russia-Kazakhstan, Kazakhstan-Uzbekistan Ustyurt, and Kazakhstan-China frontiers with zero Betpak-Dala 45,8 N step, zero Swiss-cheese Kazakh steppe voids, and clean audit_border_cliffs (--check-inter-region --audit-iso3) pass."
+    }
+  ]
+}

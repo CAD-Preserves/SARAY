@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-21T07:08:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_prehistoric_central_asian_steppe_and_oases_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Albers Equal-Area vector map of 8 prehistoric catchments with 80 catalogued sites: callouts for Gonur-Depe, Altyn-Depe, Anau, Dzharkutan, Sarazm and Dalverzin sit inside bounds with zero overlap, and 4-column bottom legend displays full clean names without ellipses."
+    },
+    {
+      "file": "fig2_prehistoric_central_asian_steppe_and_oases_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A trajectory rising from 40k (10000BC) to 1,45M (1000BC) inside uncertainty envelope with clean x-ticks (10000BC, 7000BC, 4000BC, 1000BC) and Panel B horizontal shares led by Zeravshan & Bactria (304,5k), Kopet Dag & Murgab (246,5k) and Ferghana & Chach (232k)."
+    },
+    {
+      "file": "fig3_prehistoric_central_asian_steppe_and_oases_density.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A Albers-projected Bronze Age BMAC and Andronovo kriged continuous surface (logarithmic Viridis colourbar with European decimals 0,01 to 0,1) highlighting Kopet Dag, Zeravshan and Ferghana peaks, paired with Panel B regional density bars peaking at 1,59 inhabitants per km2 in Zeravshan & Bactria."
+    },
+    {
+      "file": "fig4_prehistoric_central_asian_steppe_and_oases_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A log-log rank-size curve (n=80, Zipf alpha=0,63, R2=0,85) and Panel B top 12 excavated prehistoric centres led by Gonur-Depe (8k), Altyn-Depe (6k), Namazga-Depe (4,5k), Dzharkutan (4k), Sarazm (3,5k) and Ulug-Depe (3,5k) with generous right-axis headroom."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

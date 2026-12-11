@@ -1,0 +1,99 @@
+{
+  "domain": "SARAY",
+  "macro_scope": "Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan",
+  "sources": [
+    "ucl_caal_dated_horizons",
+    "ucl_caal_typed_monuments",
+    "althurayya_islamic_gazetteer",
+    "pleiades_antiquity",
+    "zenodo_tegiszhol_c14",
+    "c14bazaar_p3k14c_nerd",
+    "aadr_v66_central_asia_adna",
+    "archatlas_2020",
+    "uzbekistan_cabinet_res846_register",
+    "kazakhstan_adilet_order88_register",
+    "published_excavations_atlas",
+    "polaris_ia_ras_frontier",
+    "jade_xinjiang_frontier",
+    "central_asia_scholarly_catalogue"
+  ],
+  "source_record_counts": {
+    "ucl_caal_dated_horizons": 5073,
+    "ucl_caal_typed_monuments": 17381,
+    "althurayya_islamic_gazetteer": 827,
+    "pleiades_antiquity": 1613,
+    "zenodo_tegiszhol_c14": 81,
+    "c14bazaar_p3k14c_nerd": 1346,
+    "aadr_v66_central_asia_adna": 885,
+    "archatlas_2020": 2317,
+    "uzbekistan_cabinet_res846_register": 6156,
+    "kazakhstan_adilet_order88_register": 185,
+    "published_excavations_atlas": 2642,
+    "polaris_ia_ras_frontier": 2384,
+    "jade_xinjiang_frontier": 768,
+    "central_asia_scholarly_catalogue": 73
+  },
+  "domestic_assigned_records": 13149,
+  "frontier_assigned_records": 2319,
+  "catchment_counts": {
+    "domestic": 797,
+    "frontier_buffer": 256
+  },
+  "documented_site_pixels": 5571,
+  "period_geojsons": [
+    {
+      "key": "01_epipalaeolithic_mesolithic_early_neolithic",
+      "geojson_filename": "01_epipalaeolithic_mesolithic_early_neolithic.geojson",
+      "total_sites_count": 346,
+      "active_domestic_catchments": 166
+    },
+    {
+      "key": "02_chalcolithic_namazga_sarazm_botai",
+      "geojson_filename": "02_chalcolithic_namazga_sarazm_botai.geojson",
+      "total_sites_count": 180,
+      "active_domestic_catchments": 56
+    },
+    {
+      "key": "03_bronze_age_bmac_sintashta_andronovo",
+      "geojson_filename": "03_bronze_age_bmac_sintashta_andronovo.geojson",
+      "total_sites_count": 2145,
+      "active_domestic_catchments": 627
+    },
+    {
+      "key": "04_iron_age_saka_achaemenid_hellenistic",
+      "geojson_filename": "04_iron_age_saka_achaemenid_hellenistic.geojson",
+      "total_sites_count": 3037,
+      "active_domestic_catchments": 636
+    },
+    {
+      "key": "05_kushan_kangju_wusun_parthian_antiquity",
+      "geojson_filename": "05_kushan_kangju_wusun_parthian_antiquity.geojson",
+      "total_sites_count": 4077,
+      "active_domestic_catchments": 661
+    },
+    {
+      "key": "06_sogdian_turkic_early_islamic",
+      "geojson_filename": "06_sogdian_turkic_early_islamic.geojson",
+      "total_sites_count": 3013,
+      "active_domestic_catchments": 692
+    },
+    {
+      "key": "07_samanid_karakhanid_seljuk_khwarazmshah",
+      "geojson_filename": "07_samanid_karakhanid_seljuk_khwarazmshah.geojson",
+      "total_sites_count": 2783,
+      "active_domestic_catchments": 566
+    },
+    {
+      "key": "08_mongol_chagatai_timurid",
+      "geojson_filename": "08_mongol_chagatai_timurid.geojson",
+      "total_sites_count": 3898,
+      "active_domestic_catchments": 615
+    },
+    {
+      "key": "09_uzbek_khanates_kazakh_zhuzes",
+      "geojson_filename": "09_uzbek_khanates_kazakh_zhuzes.geojson",
+      "total_sites_count": 959,
+      "active_domestic_catchments": 354
+    }
+  ]
+}

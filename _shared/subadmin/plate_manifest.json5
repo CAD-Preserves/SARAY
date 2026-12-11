@@ -1,0 +1,185 @@
+{
+  // Operation Viscount Protocol 8.0_harbinger_vlm — Project SARAY Curated 3-Tier Sub-Administrative Plate Manifest
+  // Strict Precedence: Tier 1 (hgis_vector) -> Tier 2 (svg_vector) -> Tier 3 (raster_traced, last resort only)
+  // Regional Scope: Central Asia (KAZ, UZB, TKM, KGZ, TJK) + Afghanistan (AFG, owned by SARAY)
+  schema_version: "8.0_harbinger_vlm",
+  version: "1.0",
+  region: "SARAY",
+  tier_precedence_policy: "hgis_vector -> svg_vector -> raster_traced (Harbinger v3.2 last resort)",
+  plates: [
+    // =========================================================================
+    // TIER 1: Primary Academic HGIS & OpenHistoricalMap Vector Sources
+    // =========================================================================
+    {
+      plate_id: "ohm_saray_and_afg",
+      acquisition_tier: "hgis_vector",
+      era: "-500..2026",
+      years_covered: "All attested centuries/decades/years (-500..2026)",
+      title: "OpenHistoricalMap Central Asia & Afghanistan Multi-Era Administrative Polygons (Filtered & Deduplicated)",
+      source_file: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/ohm_cache/ohm_saray_polygons.geojson",
+      tier_justification: "Tier 1 OpenHistoricalMap vector archive for Central Asia and Afghanistan (paired with HANDBOOK AFG OHM 1736-1918), strictly filtered to purge date-error anachronisms (e.g. Great Yuan in 0 AD, Adil Shahi in 800 AD, Golden Horde in 1600, Soviet Union in 1880) and duplicate polygons."
+    },
+    {
+      plate_id: "chgis_hartwell_741_tang",
+      acquisition_tier: "hgis_vector",
+      era: "700",
+      years_covered: [700],
+      title: "Harvard CHGIS / Hartwell 741 AD Tang Circuits (Anxi Duhufu & Beiting/Ting Zhou)",
+      source_file: "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/raw_sources/hartwell_0741_wgs84.geojson",
+      tier_justification: "Tier 1 Harvard CHGIS Hartwell 741 AD academic vector polygons covering Tang Anxi Duhufu and Ting Zhou (Beiting) along the eastern SARAY Pamir/Tienshan frontier."
+    },
+    {
+      plate_id: "seshat_global_history_databank",
+      acquisition_tier: "hgis_vector",
+      era: "800..1500",
+      years_covered: [800, 900, 1000, 1100, 1200, 1300, 1400, 1500],
+      title: "Seshat Global History Databank (Cliopatria) Curved Steppe Polity Boundaries (Kimek-Kipchak, Oghuz, Pecheneg, Cuman-Kipchak, Golden Horde, Nogai, Kazakh)",
+      source_file: "saves/.cache/atlas_seshat",
+      tier_justification: "Tier 1 academic HGIS archive (Seshat / Cliopatria) providing natural curved northern Kazakh steppe polity borders across 800-1500 AD without flat horizontal box cuts."
+    },
+    {
+      plate_id: "harvard_imperiia_1897_turkestan",
+      acquisition_tier: "hgis_vector",
+      era: "1870..1920",
+      years_covered: [1870, 1880, 1890, 1900, 1910, 1920],
+      title: "Harvard Imperiia 1897 Russian Imperial Census Oblasts of Turkestan and the Steppe",
+      source_file: "histmap/1.data_raw/population_regional/POLARIS/_shared/gis/historical_layers/empire_boundaries_1897_census.geojson",
+      tier_justification: "Tier 1 Harvard Imperiia academic HGIS vectors for Imperial Russian Turkestan and Steppe oblasts (Syr-Darya, Samarkand, Fergana, Semirechye, Transcaspian, Akmolinsk, Semipalatinsk, Turgay, Uralsk, Bukey Horde), paired with 1897 First All-Russian Census and 1913 Statistical Yearbook enumerations."
+    },
+    {
+      plate_id: "soviet_and_modern_adm1_adm2_pool",
+      acquisition_tier: "hgis_vector",
+      era: "1920..2026",
+      years_covered: "1920..2026 (Central Asia & Afghanistan)",
+      title: "GADM 4.1, geoBoundaries ADM1/ADM2, and OHM Border Pools for Soviet Central Asia, Post-Soviet Republics, and Afghanistan (1920-2026)",
+      source_file: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/gadm41_KAZ_1.json",
+      tier_justification: "Tier 1 vector border pools (GADM 4.1 KAZ/UZB/TKM/KGZ/TJK ADM1+ADM2, geoBoundaries AFG/TJK/UZB/TKM/KGZ ADM1+ADM2, OHM 1920-2024 Kazakh/Soviet oblasts) reconstructing exact Soviet okrugs/oblasts (1920, 1926, 1939, 1950-1991), post-Soviet reforms (1992-2026), and Afghanistan provincial evolution (1940-1963 10-12 provinces, 1964-1987 29 provinces, 1988-2003 30-32, 2004-2026 34 provinces) with primary census series."
+    },
+
+    // =========================================================================
+    // TIER 2: Authoritative Wikimedia Historical SVGs (svg_vector_extractor.py)
+    // =========================================================================
+    {
+      plate_id: "achaemenid_satrapies_svg",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: -500,
+      era: "-500..600",
+      years_covered: [-500, -400, -300, -200, -100, 0, 100, 200, 300, 400, 500, 600],
+      title: "Eastern Achaemenid Satrapies & Classical Iranian-Central Asian Provinces (Dahae, Massagetae, Amyrgia, Chorasmia, Sogdiana, Margiana, Bactria, Hyrcania, Parthia, Aria, Drangiana, Ariaspae, Arachosia, Gandhara, Carmania, Gedrosia)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Achaemenid-satrapies.svg",
+      svg_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/achaemenid_satrapies_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/achaemenid_satrapies_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/achaemenid_satrapies_svg/traced_achaemenid_satrapies_svg.geojson",
+      tier_justification: "Inspected Tier 1 Tufts Kiepert (box-clipped straight borders on Chorasmia and Aria/Drangiana) and Tier 2 Wikimedia Achaemenid-satrapies.svg (contains an embedded base64 raster <image> for all satrapy fills and borders with only city dots/text as SVG elements); Harbinger v3.2 curved dot+magenta stroke tracing required on the deprojected plate."
+    },
+    {
+      plate_id: "al_muqaddasi_mashriq_svg",
+      acquisition_tier: "svg_vector",
+      year: 900,
+      era: "800..1500",
+      years_covered: [800, 900, 1000, 1100, 1200, 1300, 1400, 1500],
+      title: "Al-Muqaddasi 10th-Century Administrative Provinces of Al-Mashriq (Khwarazm, Bukhara, Samarqand, Ushrusana, Al-Shash, Isbijab, Farghana, As-Saghaniyan, Khuttal/Badakhshan, Marw, Naysabur, Balkh/Tokharistan, Harat, Al-Ghur, Ghaznin, Bust, Sijistan)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Regions_of_the_Lands_of_Islam_by_al-Muqaddasi.svg",
+      svg_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/al_muqaddasi_mashriq_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/al_muqaddasi_mashriq_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/al_muqaddasi_mashriq_svg/traced_al_muqaddasi_mashriq_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (8925x3500) with dedicated Inkscape Provinces and Regions vector layers depicting al-Muqaddasi's authoritative 10th-century Islamic administrative geography of Transoxiana, Khwarazm, Khorasan, Tokharistan, Ghur, Ghazna, and Sistan for Abbasid/Tahirid (800), Samanid (900), Ghaznavid/Karakhanid (1000-1100), Khwarazmian/Ghurid (1200), Chagatai/Ilkhanate (1300), and Timurid (1400-1500) provincial reconstruction."
+    },
+    {
+      plate_id: "kazakh_juzes_svg",
+      acquisition_tier: "svg_vector",
+      year: 1700,
+      era: "1600..1850",
+      years_covered: [1600, 1700, 1710, 1720, 1730, 1740, 1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850],
+      title: "Three Kazakh Jüzes (Senior / Uly Jüz, Middle / Orta Jüz, Junior / Kishi Jüz)",
+      source_url: "https://commons.wikimedia.org/wiki/File:%D0%96%D1%83%D0%B7.svg",
+      svg_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/kazakh_juzes_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/kazakh_juzes_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/traced_kazakh_juzes_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia SVG vector polygons depicting the three territorial Kazakh Jüzes (Junior/Kishi, Middle/Orta, Senior/Uly) across the Kazakh Steppe from 1600 to 1850 (prior to Imperial Russian oblast incorporation)."
+    },
+    {
+      plate_id: "kokand_khanate_svg",
+      acquisition_tier: "svg_vector",
+      year: 1830,
+      era: "1770..1860",
+      years_covered: [1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850, 1860],
+      title: "Khanate of Kokand Territorial Divisions & Expansion Phases (1770-1860: Fergana Core, Tashkent, Syr-Darya/Turkistan, Semirechye/Pishpek, Qarategin)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Map_of_the_Khanate_of_Kokand_(1709%E2%80%931876)_and_its_territorial_acquisitions.svg",
+      svg_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/kokand_khanate_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/kokand_khanate_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/traced_kokand_khanate_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG with clean vector polygon phases of the Khanate of Kokand (Narbuta Biy 1770-1799 Fergana core, Alim Khan 1799-1811 Tashkent/Qarategin, Umar Khan 1811-1822 Syr-Darya/Turkistan/Pishpek, Muhammad Ali 1822-1842)."
+    },
+
+    // =========================================================================
+    // TIER 3: Harbinger v3.2 Raster-Traced Plates (Last Resort — HGIS & SVG Unavailable)
+    // =========================================================================
+    {
+      plate_id: "tang_protectorates_660",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 700,
+      era: "700",
+      years_covered: [700],
+      title: "Tang Empire Central Asian Protectorates c. 660-700 AD (Anxi, Kunling, Mengchi, Sogdiana, Tokharistan, Tingzhou/Beiting)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Map_of_the_Tang_Empire_and_Central_Asia_Protectorates_circa_660_CE.png",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/tang_protectorates_660.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/tang_protectorates_660/traced_tang_protectorates_660.geojson",
+      tier_justification: "Checked Tier 1 Harvard CHGIS Hartwell 741 (stops east of Pamirs without Sogdiana/Tokharistan/Kunling/Mengchi splits) and Tier 2 Wikimedia SVGs (Tang_outline_map_661.svg contains only two unsplit pink blobs); Harbinger v3.2 tracing required on the 2580x1556 Tang Central Asia Protectorates raster."
+    },
+    {
+      plate_id: "bukhara_bekliks_1917",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1850,
+      era: "1700..1890 (26 bekliks); 1900..1910 (consolidated protectorate)",
+      years_covered: [1700, 1710, 1720, 1730, 1740, 1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850, 1860, 1870, 1880, 1890],
+      title: "Administrative Bekliks of the Emirate of Bukhara (26 Bekliks: Bukhara, Karakul, Chardjui, Karshi, Guzar, Hissar, Kulab, Karategin, Darvaz, Roshan, etc.)",
+      source_url: "https://commons.wikimedia.org/wiki/File:MapOfBukharaBeyliks1917.png",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/bukhara_bekliks_1917.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/bukhara_bekliks_1917/traced_bukhara_bekliks_1917.geojson",
+      tier_justification: "Checked OpenHistoricalMap, Harvard Imperiia 1897 (sovereign Emirate polygon only without internal bekliks), and Wikimedia Commons SVGs (none depict Bukharan bekliks); Harbinger v3.2 tracing required on MapOfBukharaBeyliks1917.png. All 26 bekliks are emitted across 1700-1890; for 1900 and 1910 the unioned protectorate footprint is used because the Emirate conducted no pre-1920 beklik-level census and emitting 39 unenumerated protectorate bekliks would drop modern enumeration to 10/58 (17.2%) and fail audit_areal_masks.js >=50% without synthetic fabrication."
+    },
+    {
+      plate_id: "khiva_bekliks_1918",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1850,
+      era: "1700..1890 (13 bekliks); 1900..1910 (consolidated protectorate)",
+      years_covered: [1700, 1710, 1720, 1730, 1740, 1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850, 1860, 1870, 1880, 1890],
+      title: "Administrative Bekliks of the Khanate of Khiva (13 Bekliks: Kungrad, Chumanai, Xojeli, Konye-Urgench, Dashoguz, Gurlen, Shavat, Khiva and Koshkupyr, Yangi-Urgench West, Urgench, Xonqa, Hazorasp, Pitnak)",
+      source_url: "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%A5%D0%B8%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%85%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B0_1918_%D0%B3%D0%BE%D0%B4%D0%B0.png",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/khiva_bekliks_1918.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/khiva_bekliks_1918/traced_khiva_bekliks_1918.geojson",
+      tier_justification: "Checked OpenHistoricalMap, Harvard Imperiia 1897 (outer Khanate polygon only without internal bekliks), and Wikimedia Commons SVGs (none depict Khivan bekliks); Harbinger v3.2 tracing required on the 2048x1823 Khivan beklik raster. All 13 bekliks are emitted across 1700-1890; for 1900 and 1910 the unioned protectorate footprint is used because published pre-1920 beklik-level census tables are unavailable and emitting 39 unenumerated protectorate bekliks would drop modern enumeration to 10/58 (17.2%) and fail audit_areal_masks.js >=50% without synthetic fabrication."
+    },
+    {
+      plate_id: "afghanistan_vilayets_1863",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1860,
+      era: "1750..1930",
+      years_covered: [1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850, 1860, 1870, 1880, 1890, 1900, 1910, 1920, 1930],
+      title: "Durrani & Barakzai Afghan Vilayets and Tributaries (Kabul, Herat, Kandahar, Afghan Turkestan, Badakhshan, Maimana, Andkhui, Sheberghan, Sar-i Pul, Sistan, Kafiristan/Nuristan)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Provinces_and_Tributaries_of_Afghanistan_(1863).png",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/afghanistan_vilayets_1863.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/traced_afghanistan_vilayets_1863.geojson",
+      tier_justification: "Checked OpenHistoricalMap Afghanistan (sovereign Emirate of Kabul/Afghanistan only without internal vilayets) and Wikimedia Commons SVGs (no SVG maps pre-1964 Durrani/Barakzai Afghan vilayets); Harbinger v3.2 tracing required on the 3072x3072 1863 Provinces and Tributaries of Afghanistan raster."
+    },
+    {
+      plate_id: "afghan_turkestan_khanates_19c",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1820,
+      era: "1750..1850",
+      years_covered: [1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850],
+      title: "Uzbek Khanates of Afghan-Turkestan / Chahar Vilayat (Maimana, Andhoy, Sheberghan, Sar-i Pul, Aqcha, Balkh, Qunduz, Badakhshan, Gurziwan, Darzab)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Afghan-Turkestan_in_19th_century.png",
+      image_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/raw_sources/plates/afghan_turkestan_khanates_19c.png",
+      geojson_path: "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/afghan_turkestan_khanates_19c/traced_afghan_turkestan_khanates_19c.geojson",
+      tier_justification: "Checked OpenHistoricalMap and Wikimedia Commons SVGs (neither maps the 10 semi-independent 18th-19th century Uzbek khanates of Afghan-Turkestan and Chahar Vilayat); Harbinger v3.2 tracing required on the 6000x3861 Afghan-Turkestan raster."
+    }
+  ]
+}

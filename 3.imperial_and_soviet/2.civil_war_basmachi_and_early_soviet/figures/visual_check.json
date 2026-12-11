@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-21T07:08:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_russian_civil_war_basmachi_and_early_soviet_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Albers vector map of 10 early Soviet regional divisions with 1.303 cleaned settlements (zero urban boroughs) showing rapid urbanisation across Tashkent, Karaganda, Samarkand, Ashgabat, Semey and Bishkek."
+    },
+    {
+      "file": "fig2_russian_civil_war_basmachi_and_early_soviet_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A demographic curve capturing the 1920AD Civil War trough (12,68M), 1926AD recovery (13,68M), 1933AD Kazakh Asharshylyk Famine trough (12,85M) and 1939-1945AD expansion to 16,95M, alongside Panel B 1945AD regional shares led by Uzbek SSR East (3,42M) and North & East Kazakh SSR (3,25M)."
+    },
+    {
+      "file": "fig3_russian_civil_war_basmachi_and_early_soviet_density.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A 1930AD continuous population density surface and Panel B 1945AD regional densities contrasting high-density Uzbek SSR East against arid western Kazakh and Turkmen basins."
+    },
+    {
+      "file": "fig4_russian_civil_war_basmachi_and_early_soviet_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected updated Panel A rank-size curve (n=1.303, Zipf alpha=1,08, R2=0,91) and Panel B authentic 1939 Census top 12 cities: Tashkent (556k), Karaganda (165,8k), Samarkand (136,3k), Ashgabat (126,6k), Semey (109,7k), Bishkek (92,8k), Petropavl (91,7k), Andijan (84,7k), Kokand (84,6k), Namangan (79,5k), Oral (67,6k) and Taraz (63,7k)."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

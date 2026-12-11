@@ -1,0 +1,632 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9466,
+      "land_water_iou": 0.959,
+      "max_jacobian_anisotropy": 1.0413,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\calib_al_muqaddasi_mashriq_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "al_muqaddasi_mashriq_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\gcp_report_al_muqaddasi_mashriq_svg.json",
+      "rms_px": 0.752,
+      "verified_at": "2026-12-03T10:05:22.717Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\gcp_report_al_muqaddasi_mashriq_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.5827
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9568,
+      "land_water_iou": 0.9526,
+      "max_jacobian_anisotropy": 1.0208,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\calib_kazakh_juzes_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kazakh_juzes_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\gcp_report_kazakh_juzes_svg.json",
+      "rms_px": 0.329,
+      "verified_at": "2026-12-03T10:05:22.851Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\gcp_report_kazakh_juzes_svg.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.8829
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9887,
+      "land_water_iou": 0.9821,
+      "max_jacobian_anisotropy": 0.9922,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\calib_tang_protectorates_660.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "tang_protectorates_660",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\gcp_report_tang_protectorates_660.json",
+      "rms_px": 0.924,
+      "verified_at": "2026-12-03T10:05:23.048Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\gcp_report_tang_protectorates_660.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9259
+    },
+    {
+      "coast_chamfer_median_px": 99,
+      "edge_f1_3px": 0,
+      "land_water_iou": 1,
+      "max_jacobian_anisotropy": 1.3708,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\calib_khiva_bekliks_1918.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "khiva_bekliks_1918",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\gcp_report_khiva_bekliks_1918.json",
+      "rms_px": 1.411,
+      "verified_at": "2026-12-03T10:06:18.677Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\gcp_report_khiva_bekliks_1918.json.water_params.json",
+      "worst_tile_median_px": 99,
+      "worst_tile_recall_3px": 0
+    },
+    {
+      "coast_chamfer_median_px": 99,
+      "edge_f1_3px": 0,
+      "land_water_iou": 1,
+      "max_jacobian_anisotropy": 1.0318,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\calib_afghanistan_vilayets_1863.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "afghanistan_vilayets_1863",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\gcp_report_afghanistan_vilayets_1863.json",
+      "rms_px": 1.615,
+      "verified_at": "2026-12-03T10:06:18.853Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\gcp_report_afghanistan_vilayets_1863.json.water_params.json",
+      "worst_tile_median_px": 99,
+      "worst_tile_recall_3px": 0
+    },
+    {
+      "coast_chamfer_median_px": 99,
+      "edge_f1_3px": 0,
+      "land_water_iou": 1,
+      "max_jacobian_anisotropy": 1.0047,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\calib_afghan_turkestan_khanates_19c.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "afghan_turkestan_khanates_19c",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\gcp_report_afghan_turkestan_khanates_19c.json",
+      "rms_px": 0.276,
+      "verified_at": "2026-12-03T10:06:19.026Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\gcp_report_afghan_turkestan_khanates_19c.json.water_params.json",
+      "worst_tile_median_px": 99,
+      "worst_tile_recall_3px": 0
+    },
+    {
+      "coast_chamfer_median_px": 99,
+      "edge_f1_3px": 0,
+      "land_water_iou": 1,
+      "max_jacobian_anisotropy": 1.2724,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\calib_bukhara_bekliks_1917.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "bukhara_bekliks_1917",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\gcp_report_bukhara_bekliks_1917.json",
+      "rms_px": 2.156,
+      "verified_at": "2026-12-03T10:10:08.246Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\gcp_report_bukhara_bekliks_1917.json.water_params.json",
+      "worst_tile_median_px": 99,
+      "worst_tile_recall_3px": 0
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.885,
+      "land_water_iou": 0.9431,
+      "max_jacobian_anisotropy": 0.9853,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\calib_achaemenid_satrapies_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "achaemenid_satrapies_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\gcp_report_achaemenid_satrapies_svg.json",
+      "rms_px": 0.531,
+      "verified_at": "2026-12-03T10:13:11.492Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\gcp_report_achaemenid_satrapies_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.7363
+    },
+    {
+      "coast_chamfer_median_px": 99,
+      "edge_f1_3px": 0,
+      "land_water_iou": 1,
+      "max_jacobian_anisotropy": 1.3199,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\calib_kokand_khanate_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kokand_khanate_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\gcp_report_kokand_khanate_svg.json",
+      "rms_px": 1.998,
+      "verified_at": "2026-12-03T10:34:16.304Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\gcp_report_kokand_khanate_svg.json.water_params.json",
+      "worst_tile_median_px": 99,
+      "worst_tile_recall_3px": 0
+    }
+  ],
+  "approved_at": "2026-12-03T12:59:34.675Z",
+  "auditor_conv_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_zoom_crops.png",
+      "notes": "Inspected kazakh_juzes_svg blind_blend, 4 zoom_crops, and calib overlay: Senior/Middle/Junior Juzes and Bukey Horde red vectors track base SVG boundaries at 1-px fidelity across the Aral Sea northern bays, Syr-Darya tripoint, and Lake Balkhash shore with zero gaps, river holes, or simplification (LOO 0.33px, IoU 0.953, simplify_tol 0.0).",
+      "plate_id": "kazakh_juzes_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_zoom_crops.png",
+      "notes": "Inspected afghanistan_vilayets_1863 blind_blend, 4 zoom_crops, and calib overlay: all 11 vilayets and tributaries (Herat, Kandahar, Kabul, Afghan Turkestan, Badakhshan, Maimana, Andkhui, Sheberghan, Sar-i Pul, Sistan, Nuristan) trace both thick black tributary borders and thin dark-green vilayet lines down their centrelines with zero text cutouts, zero gaps, and clean Amu Darya/Helmand homography fit (LOO 1.62px, Aniso 1.03, hr_scale 14, simplify_tol 0.0).",
+      "plate_id": "afghanistan_vilayets_1863"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_zoom_crops.png",
+      "notes": "Rev 2 PASS for kokand_khanate_svg: expanded 61-82E 35.8-47.5N warp eliminates top box cut so full Chu-Almaty and Aq Masjid lobes sit inside frame; Balkhash SW, L. Issiq Kul, Kokand (0.4px), Andijan (0.5px), and Khojand (1.4px) align tightly (LOO 2.00px, hr_scale 9, simplify_tol 0.0); 3 tiny NE10m Sokh/Vorukh/Shahimardan mask holes noted for fill_interior_land_holes verification in final QA.",
+      "plate_id": "kokand_khanate_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_zoom_crops.png",
+      "notes": "PASS for tang_protectorates_660: all 3 colour-shaded Tang protectorate zones (Tingzhou/Xizhou, Anxi Protectorate, Western Turkic Protectorates spanning Kunling-Mengchi-Sogdiana-Tokharistan) trace subtle relief-shaded colour transitions cleanly around Lake Balkhash, Almalik, Kucha, Kashgar, Bukhara, Herat, Zaranj, and Kabul with zero hillshade/text holes and tight coastal alignment (LOO 0.92px, IoU 0.982, Aniso 0.99, simplify_tol 0.0).",
+      "plate_id": "tang_protectorates_660"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_zoom_crops.png",
+      "notes": "PASS for al_muqaddasi_mashriq_svg: all 21 Al-Muqaddasi Mashriq dashed-border SVG provinces (Khwarazm, Bukhara, Samarqand, Ushrusana, Al-Shash, Isbijab, Farghana, As-Saghaniyan/Khuttal, Tirmidh, Balkh, Juzjan, Marw, Harat, Al-Ghur, Ghaznin, Bust, Sijistan, plus western border provinces) match the base SVG dotted loops at 1-px precision with tight Caspian/Gulf alignment (LOO 0.75px, Med 0.00px, IoU 0.959, Aniso 1.04, simplify_tol 0.0).",
+      "plate_id": "al_muqaddasi_mashriq_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_zoom_crops.png",
+      "notes": "PASS for khiva_bekliks_1918: all 13 enclosed white-bordered Khivan beklik compartments (Kungrad, Chumanai, Xojeli, Konye-Urgench, Dashoguz, Gurlen, Shavat, Khiva and Koshkupyr, Yangi-Urgench West, Urgench, Xonqa, Hazorasp, Pitnak) match the black frontier, Amu Darya bank, and thin white internal borders at 1-px fidelity with zero cutouts across Khorezm khanate text and tight Aral/Amu Darya alignment (LOO 1.41px, Aniso 1.37, hr_scale 16, simplify_tol 0.0).",
+      "plate_id": "khiva_bekliks_1918"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_zoom_crops.png",
+      "notes": "Rev 2 PASS for bukhara_bekliks_1917: all 26/26 Bukharan bekliks cleanly separated including Nurata vs Khatirchi along the exact grey border centreline; Zoom 1-4 confirm Kitab/Shakhrisabz/Yakkabag borders no longer dip into text, northern Chirakchi/Kitab/Hissar black frontier wedges are eliminated, and Khatirchi eastern bridge spur is completely gone (hr_scale 12, LOO 2.16px, simplify_tol 0.0).",
+      "plate_id": "bukhara_bekliks_1917"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_zoom_crops.png",
+      "notes": "PASS for afghan_turkestan_khanates_19c: all 10/10 Uzbek khanates of Afghan Turkestan (Badakhshan, Qunduz, Balkh, Aqcha, Andhoy, Maimana, Sheberghan, Sar-i Pul, Darzab, Gurziwan) trace shaded colour transitions cleanly at 1-px fidelity across Zoom 1-4 with zero interior text/symbol/dash-dot cutouts and razor-sharp homography fit (LOO 0.28px, Aniso 1.00, hr_scale 16, simplify_tol 0.0).",
+      "plate_id": "afghan_turkestan_khanates_19c"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_zoom_crops.png",
+      "notes": "PASS for achaemenid_satrapies_svg: all 16 eastern Achaemenid satrapies (Dahae, Massagetae, Amyrgia, Chorasmia, Sogdia, Hyrcania, Margiana, Bactria, Parthia, Aria, Drangiana, Ariaspae, Arachosia, Gandara, Carmania, Gedrosia) trace dotted/magenta borders at 1-px fidelity across Zoom 1-4 with zero graticule splits (60E/70E/40N/30N), zero river/road/text cutouts, and tight coastal alignment (LOO 0.53px, IoU 0.943, Aniso 0.99, hr_scale 6, simplify_tol 0.0).",
+      "plate_id": "achaemenid_satrapies_svg"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_blind_blend.png",
+      "notes": "Audited kazakh_juzes_svg blind_blend and zoom_crops PASS: Senior/Middle/Junior Juzes and Bukey Horde match SVG fills at 1-px fidelity (LOO 0.33px, IoU 0.953)."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_blind_blend.png",
+      "notes": "Audited kokand_khanate_svg Rev 2 blind_blend and zoom_crops PASS: expanded 61-82E 35.8-47.5N warp eliminates top cut with tight Balkhash and Issyk-Kul alignment (LOO 2.00px)."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_blind_blend.png",
+      "notes": "Audited afghanistan_vilayets_1863 blind_blend and zoom_crops PASS: all 11 vilayets and tributaries follow black and green strokes cleanly with zero text holes (LOO 1.62px, hr_scale 14)."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_blind_blend.png",
+      "notes": "Audited bukhara_bekliks_1917 Rev 2 blind_blend and zoom_crops PASS: all 26/26 bekliks split cleanly including Nurata vs Khatirchi with zero northern frontier wedges or east spurs (LOO 2.16px)."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_blind_blend.png",
+      "notes": "Audited tang_protectorates_660 blind_blend and zoom_crops PASS: all 3 Tang protectorate colour zones traced over mountain relief cleanly with tight coastal alignment (LOO 0.92px, IoU 0.982)."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_blind_blend.png",
+      "notes": "Audited al_muqaddasi_mashriq_svg blind_blend and zoom_crops PASS: all 21 Al-Muqaddasi dashed-border Mashriq provinces match SVG paths at 1-px precision (LOO 0.75px, IoU 0.959)."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_blind_blend.png",
+      "notes": "Audited khiva_bekliks_1918 blind_blend and zoom_crops PASS: all 13 Khivan bekliks trace thin white borders across Khorezm khanate text with zero cutouts (LOO 1.41px, hr_scale 16)."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_blind_blend.png",
+      "notes": "Audited afghan_turkestan_khanates_19c blind_blend and zoom_crops PASS: all 10/10 Afghan Turkestan khanates trace shaded hues cleanly with homography LOO 0.28px and hr_scale 16."
+    },
+    {
+      "file": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_blind_blend.png",
+      "notes": "Audited achaemenid_satrapies_svg blind_blend and zoom_crops PASS: all 16 eastern satrapies trace fine dotted and magenta borders with zero graticule splits (LOO 0.53px, IoU 0.943)."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "saray_subadmin_-500.png",
+      "notes": "Inspected SARAY -500 (15 units, single-panel, zero blank panel): Harbinger-traced eastern Achaemenid satrapies cover Central Asia and Afghanistan cleanly with zero Kiepert box cuts or interior holes."
+    },
+    {
+      "file": "saray_subadmin_-300.png",
+      "notes": "Inspected SARAY -300 (15 units, single-panel): contemporaneous Seleucid and Mauryan eastern satrapies plus Kingdom of Chorasmia and Dahae with zero Achaemenid anachronisms or dual-atlas defects."
+    },
+    {
+      "file": "saray_subadmin_0.png",
+      "notes": "Inspected SARAY 0 AD (16 units, single-panel): contemporaneous Kangju, Dayuan, Kushan Bactria, Indo-Parthian Arachosia/Sakastan, and Xiongnu with zero Great Yuan anachronism and unadministered steppe uid 0."
+    },
+    {
+      "file": "saray_subadmin_700.png",
+      "notes": "Inspected SARAY 700 AD (24 units, single-panel): Tang Western Turkic and Anxi Protectorates paired with CHGIS circuits, Kangar Union, and Mashriq provinces with zero Fergana dots or interior gaps."
+    },
+    {
+      "file": "saray_subadmin_800.png",
+      "notes": "Inspected SARAY 800 AD (25 units, single-panel): all 21 Al-Muqaddasi Mashriq provinces fused without dotted-loop canals plus Khazaria and Kimek-Kipchak steppe and zero Adil Shahi anachronism."
+    },
+    {
+      "file": "saray_subadmin_1800.png",
+      "notes": "Inspected SARAY 1800 (64 units, single-panel, Round 3 rebuilt): Kazakh Juzes without pre-1801 Bukey Horde oval, 26 Bukhara and 13 Khiva bekliks, 10 Afghan Turkestan khanates, Durrani vilayets plus Wakhan, zero Mughal Empire."
+    },
+    {
+      "file": "saray_subadmin_1850.png",
+      "notes": "Inspected SARAY 1850 (66 units, single-panel, Round 3 rebuilt): Bukey Horde active post-1801, full Chu-Almaty Kokand phases, Bukhara/Khiva bekliks, Barakzai vilayets, Transcaspian domains, zero Mughal anachronism."
+    },
+    {
+      "file": "saray_subadmin_1880.png",
+      "notes": "Inspected SARAY 1880 (63 units, single-panel): Imperial Russian Turkestan and Steppe oblasts, Merv and Akhal-Tekke pre-conquest domains, Bukharan and Khivan bekliks, Afghan vilayets, zero Talpur or Soviet anachronisms."
+    },
+    {
+      "file": "saray_subadmin_1930.png",
+      "notes": "Inspected SARAY 1930 (31 units, enum 26, pop 13.77M, two-panel Log10): 1926 Soviet Census oblasts, okrugs, Kirghiz ASSR, and Tajik SSR cleanly rendered in Viridis density beside grey Afghan vilayets."
+    },
+    {
+      "file": "saray_subadmin_2026.png",
+      "notes": "Inspected SARAY 2026 (88 units, enum 88, pop 133.84M, two-panel Log10): all 5 post-Soviet republics plus all 34 AFG provinces enumerated smoothly after Round 3 removal of 2020 settled-only cliff (max YoY 3.01 pct)."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-03T10:15:58.338Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected kazakh_juzes_svg blind_blend, 4 zoom_crops, and calib overlay: Senior/Middle/Junior Juzes and Bukey Horde red vectors track base SVG boundaries at 1-px fidelity across the Aral Sea northern bays, Syr-Darya tripoint, and Lake Balkhash shore with zero gaps, river holes, or simplification (LOO 0.33px, IoU 0.953, simplify_tol 0.0).",
+      "plate_id": "kazakh_juzes_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T10:29:29.795Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected afghanistan_vilayets_1863 blind_blend, 4 zoom_crops, and calib overlay: all 11 vilayets and tributaries (Herat, Kandahar, Kabul, Afghan Turkestan, Badakhshan, Maimana, Andkhui, Sheberghan, Sar-i Pul, Sistan, Nuristan) trace both thick black tributary borders and thin dark-green vilayet lines down their centrelines with zero text cutouts, zero gaps, and clean Amu Darya/Helmand homography fit (LOO 1.62px, Aniso 1.03, hr_scale 14, simplify_tol 0.0).",
+      "plate_id": "afghanistan_vilayets_1863",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T10:41:09.717Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Rev 2 PASS for kokand_khanate_svg: expanded 61-82E 35.8-47.5N warp eliminates top box cut so full Chu-Almaty and Aq Masjid lobes sit inside frame; Balkhash SW, L. Issiq Kul, Kokand (0.4px), Andijan (0.5px), and Khojand (1.4px) align tightly (LOO 2.00px, hr_scale 9, simplify_tol 0.0); 3 tiny NE10m Sokh/Vorukh/Shahimardan mask holes noted for fill_interior_land_holes verification in final QA.",
+      "plate_id": "kokand_khanate_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:03:44.921Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS for tang_protectorates_660: all 3 colour-shaded Tang protectorate zones (Tingzhou/Xizhou, Anxi Protectorate, Western Turkic Protectorates spanning Kunling-Mengchi-Sogdiana-Tokharistan) trace subtle relief-shaded colour transitions cleanly around Lake Balkhash, Almalik, Kucha, Kashgar, Bukhara, Herat, Zaranj, and Kabul with zero hillshade/text holes and tight coastal alignment (LOO 0.92px, IoU 0.982, Aniso 0.99, simplify_tol 0.0).",
+      "plate_id": "tang_protectorates_660",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:10:55.883Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS for al_muqaddasi_mashriq_svg: all 21 Al-Muqaddasi Mashriq dashed-border SVG provinces (Khwarazm, Bukhara, Samarqand, Ushrusana, Al-Shash, Isbijab, Farghana, As-Saghaniyan/Khuttal, Tirmidh, Balkh, Juzjan, Marw, Harat, Al-Ghur, Ghaznin, Bust, Sijistan, plus western border provinces) match the base SVG dotted loops at 1-px precision with tight Caspian/Gulf alignment (LOO 0.75px, Med 0.00px, IoU 0.959, Aniso 1.04, simplify_tol 0.0).",
+      "plate_id": "al_muqaddasi_mashriq_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:14:57.843Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS for khiva_bekliks_1918: all 13 enclosed white-bordered Khivan beklik compartments (Kungrad, Chumanai, Xojeli, Konye-Urgench, Dashoguz, Gurlen, Shavat, Khiva and Koshkupyr, Yangi-Urgench West, Urgench, Xonqa, Hazorasp, Pitnak) match the black frontier, Amu Darya bank, and thin white internal borders at 1-px fidelity with zero cutouts across Khorezm khanate text and tight Aral/Amu Darya alignment (LOO 1.41px, Aniso 1.37, hr_scale 16, simplify_tol 0.0).",
+      "plate_id": "khiva_bekliks_1918",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:15:38.692Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_blind_blend.png",
+      "iterations": 2,
+      "notes": "Rev 2 PASS for bukhara_bekliks_1917: all 26/26 Bukharan bekliks cleanly separated including Nurata vs Khatirchi along the exact grey border centreline; Zoom 1-4 confirm Kitab/Shakhrisabz/Yakkabag borders no longer dip into text, northern Chirakchi/Kitab/Hissar black frontier wedges are eliminated, and Khatirchi eastern bridge spur is completely gone (hr_scale 12, LOO 2.16px, simplify_tol 0.0).",
+      "plate_id": "bukhara_bekliks_1917",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:25:29.120Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS for afghan_turkestan_khanates_19c: all 10/10 Uzbek khanates of Afghan Turkestan (Badakhshan, Qunduz, Balkh, Aqcha, Andhoy, Maimana, Sheberghan, Sar-i Pul, Darzab, Gurziwan) trace shaded colour transitions cleanly at 1-px fidelity across Zoom 1-4 with zero interior text/symbol/dash-dot cutouts and razor-sharp homography fit (LOO 0.28px, Aniso 1.00, hr_scale 16, simplify_tol 0.0).",
+      "plate_id": "afghan_turkestan_khanates_19c",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:42:30.262Z",
+      "auditor_id": "267fad90-b425-44cb-bedb-7eafb2243354",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS for achaemenid_satrapies_svg: all 16 eastern Achaemenid satrapies (Dahae, Massagetae, Amyrgia, Chorasmia, Sogdia, Hyrcania, Margiana, Bactria, Parthia, Aria, Drangiana, Ariaspae, Arachosia, Gandara, Carmania, Gedrosia) trace dotted/magenta borders at 1-px fidelity across Zoom 1-4 with zero graticule splits (60E/70E/40N/30N), zero river/road/text cutouts, and tight coastal alignment (LOO 0.53px, IoU 0.943, Aniso 0.99, hr_scale 6, simplify_tol 0.0).",
+      "plate_id": "achaemenid_satrapies_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/plate_manifest.json5",
+  "region": "SARAY",
+  "round": 3,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2016,
+        816
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 8.392,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\trace_report_kazakh_juzes_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:14:25.921Z",
+      "year": 1700,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kazakh_juzes_svg\\kazakh_juzes_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 14,
+      "native_hr_resolution": [
+        2268,
+        1736
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 19.794,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\trace_report_afghanistan_vilayets_1863.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:27:54.159Z",
+      "year": 1860,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghanistan_vilayets_1863\\afghanistan_vilayets_1863_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        2268,
+        1269
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 14.932,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\trace_report_kokand_khanate_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:40:33.314Z",
+      "year": 1830,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\kokand_khanate_svg\\kokand_khanate_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 2,
+      "native_hr_resolution": [
+        1200,
+        624
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 2.496,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/tang_protectorates_660/trace_report_tang_protectorates_660.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:01:41.050Z",
+      "year": 700,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\tang_protectorates_660\\tang_protectorates_660_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        1152,
+        828
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 3.452,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/al_muqaddasi_mashriq_svg/trace_report_al_muqaddasi_mashriq_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:08:12.368Z",
+      "year": 900,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\al_muqaddasi_mashriq_svg\\al_muqaddasi_mashriq_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 16,
+      "native_hr_resolution": [
+        1536,
+        1056
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 22.667,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/khiva_bekliks_1918/trace_report_khiva_bekliks_1918.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:12:27.421Z",
+      "year": 1840,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\khiva_bekliks_1918\\khiva_bekliks_1918_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 12,
+      "native_hr_resolution": [
+        1728,
+        744
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 12.488,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/bukhara_bekliks_1917/trace_report_bukhara_bekliks_1917.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:14:15.768Z",
+      "year": 1850,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\bukhara_bekliks_1917\\bukhara_bekliks_1917_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 16,
+      "native_hr_resolution": [
+        2208,
+        1184
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 41.135,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/afghan_turkestan_khanates_19c/trace_report_afghan_turkestan_khanates_19c.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:24:09.237Z",
+      "year": 1820,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\afghan_turkestan_khanates_19c\\afghan_turkestan_khanates_19c_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        1908,
+        1656
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.657,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/georef/achaemenid_satrapies_svg/trace_report_achaemenid_satrapies_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:41:18.476Z",
+      "year": -500,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\SARAY\\_shared\\subadmin_hgis\\georef\\achaemenid_satrapies_svg\\achaemenid_satrapies_svg_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "5189863c-dde2-4b1a-9a7c-7ccad14250dd",
+  "worker_role": "viscount_subadmin_worker"
+}

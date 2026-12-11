@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_modern_afghanistan_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Spatial map of Afghanistan after 1919 (1919AD to 2026AD, n=1.148) shades provincial subdivisions in pastel green with settlement clusters in Kabul, Nangarhar, northern valleys, Herat, and Kandahar, crisp hydrography including Amu Darya and Helmand rivers, seven non-overlapping callouts (Mazār-e Sharīf, Kunduz, Taloqan, Herāt, Kābul, Jalālābād, Kandahār), and a clean legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_modern_afghanistan_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Aggregate Population Trajectory traces a smooth regional total curve and pale blue uncertainty band ascending from 1919AD (~6,3M) through 1954AD and 1990AD to 2025AD (~42,7M) across 10M–50M ticks, paired with eight 2025AD horizontal blue bars for Uruzgan (2,36M), Hirat (2,35M), Hilmand (2,35M), Kandahar (2,27M), Farah (2,2M), Badakhshan (2,12M), Nimroz (2,01M), and Ghor (1,9M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_modern_afghanistan_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Subadmin Census Surface (2010AD) 5-arcminute log-scaled viridis raster distinguishes densely settled Kabul, Jalalabad, and northern oasis belts from arid south-western Registan basins against a 1–10k+ colourbar, paired with 2025AD Mean Density teal bars led by Kapisa (230,9), Parwan (166,4), Laghman (159,7), Khost (155,7), Kabul (150), Logar (149,9), Kunar (146,2), and Paktya (135,9).",
+      "approved": true
+    },
+    {
+      "file": "fig4_modern_afghanistan_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Log-log Settlement Rank-Size Distribution renders Observed (n=1.148) smoothly without flat horizontal shelves along a red Zipf line (α = 1,27, R² = 0,96) with 1k–1M ticks, paired with twelve cleanly spaced orange settlement bars led by Kābul (4,76M), Herāt (615,9k), Kandahār (561,2k), Mazār-e Sharīf (523,3k), Jalālābād (291,6k), and Taloqan (286,5k) down to Paghmān (120k).",
+      "approved": true
+    }
+  ]
+}

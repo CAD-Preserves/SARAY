@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-21T07:08:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_turkic_migrations_and_islamisation_turan_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Albers vector map of 9 mediaeval Turan and Transoxiana provinces with 1.029 sites: non-overlapping callouts mark Merv, Bukhara, Samarkand, Old Termez, Kunya-Urgench, Tashkent and Otrar across the Syr Darya, Zeravshan and Amu Darya trade corridors."
+    },
+    {
+      "file": "fig2_turkic_migrations_and_islamisation_turan_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A expansion from 3,55M (500AD) to a pre-Mongol Samanid-Karakhanid-Khwarazmshah zenith of 6,95M (1219AD) and Panel B 1219AD shares led by Mawarannahr Core (1,46M), Ferghana & Ustrushana (1,11M), Chach, Ilak & Isfijab (903,5k) and Khurasan & Merv (834k)."
+    },
+    {
+      "file": "fig3_turkic_migrations_and_islamisation_turan_density.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A Samanid-Karakhanid continuous kriged surface capturing intense oasis urbanisation across Bukhara, Samarkand, Merv, Khwarazm and Semirechye Chu-Talas towns, paired with Panel B regional density bars in European decimals."
+    },
+    {
+      "file": "fig4_turkic_migrations_and_islamisation_turan_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A rank-size curve (n=1.029 mediaeval cities and caravanserai towns) and Panel B leading urban metropolises led by Merv, Samarkand, Bukhara, Kunya-Urgench, Old Termez, Tashkent, Otrar and Balasagun with crisp typography."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

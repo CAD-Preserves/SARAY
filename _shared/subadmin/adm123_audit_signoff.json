@@ -1,0 +1,294 @@
+{
+  "approved_at": "2026-12-07T04:22:54.262Z",
+  "auditor_conv_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "saray_adm1_antiquity_medieval",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1000.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1500.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:15.780Z",
+      "source": "Al-Muqaddasi 985 CE; Bregel (2003); Seshat Cliopatria; OpenHistoricalMap (2025)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "saray_adm1_early_modern_khanates",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1800.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1880.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:15.901Z",
+      "source": "Bregel (2003); Becker (1968); Lee (1996); Gommans (1995)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "saray_adm1_imperial_1897",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1900.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:16.006Z",
+      "source": "Harvard Imperiia Project (2018); Pierce (1960); Bregel (2003); Gregorian (1969)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "saray_adm1_soviet_1924_1991",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1930.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1950.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1980.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:16.102Z",
+      "source": "OpenHistoricalMap (2025); Sulimov (1936); USSR 1939-1989 Censuses; Gregorian (1969)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "saray_adm1_modern_post1991",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_2000.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:16.198Z",
+      "source": "geoBoundaries (2023); GADM v4.1 (2022); OCHA COD-AB Afghanistan; National Statistical Agencies",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "saray_adm2_khanates_19c",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1800.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1880.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:16.301Z",
+      "source": "Bregel (2003); Becker (1968); Lee (1996) (Bukhara/Khiva bekliks + Russian Turkestan pre-1897 uezds)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "saray_adm2_imperial_1897_uezds",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1900.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:16.444Z",
+      "source": "Georeferenced Russian Empire 1897 uezds clipped to Imperiia (2018) oblasts + Bukhara/Khiva bekliks",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "saray_adm2_modern_districts",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_2000.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:16.545Z",
+      "source": "geoBoundaries (2023); GADM v4.1 (2022); OCHA COD-AB Afghanistan (2004+); National Statistical Agencies",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "saray_adm3_modern_subdistricts",
+      "pngs": [
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm3/SARAY_adm3_2000.png",
+        "F:/Active Projects/Project 1509 - SVEA/histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm3/SARAY_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:16:16.665Z",
+      "source": "OCHA HDX COD-AB Kyrgyzstan ADM3 (NSC); OpenStreetMap Admin Level 8 (KAZ/UZB/TJK); National Censuses",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "SARAY",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 APPROVED across all 9 active SARAY layers across ADM1, ADM2, and ADM3. All 34 QA PNGs inspected, all 4 Round 1 defects resolved, and shard, mask, and comprehensiveness audits pass with 0 errors."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T01:45:33.877Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_soviet_raions_1945_1991",
+      "notes": "Inspected SARAY_adm2_1950.png: Back-projects modern 2022/2023 GADM4.1 and geoBoundaries ADM2 polygons verbatim to 1950 with post-1991/2019 names (Altai Raion, Bayterek Raion, Birzhan Sal Raion, Ayteke Bi Raion, Turkmenbashy Raion, Vahdat), while 78.4% (392/500) of raions are unenumerated grey.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1950.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T01:45:33.983Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_soviet_raions_1945_1991",
+      "notes": "Inspected SARAY_adm2_1980.png: Back-projects modern 2022/2023 GADM/geoBoundaries ADM2 polygons and post-independence names (Altai, Bayterek, Birzhan Sal, Aitmatov, Lakhsh) across Soviet Central Asia, AND emits all 398 modern post-2005 Afghan ADM2 districts from 1964 onward (only 280/898 enumerated).",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1980.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:24.764Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_antiquity_medieval",
+      "notes": "Round 2 PASS (SARAY_adm1_1000.png & qa_adm1_1000.png): 25 organic medieval divisions (Kimek-Kipchak, Oghuz Yabgu, Qarluq-Qarakhanid Jetisu, Tian Shan Qarakhanid, Karakum/Kyzylkum, Merv, Bust, Saghaniyan); zero modern oblast cuts.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:24.855Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_antiquity_medieval",
+      "notes": "Round 2 PASS (SARAY_adm1_1500.png & qa_adm1_1500.png): 14 historical Timurid/Shaybanid/Nogai/Kazakh divisions (Dasht-i Qipchaq, Nogai Horde, Karakum/Kyzylkum, Bukhara, Balkh, Herat, Kabul, Qandahar); all straight modern borders removed.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:24.946Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_early_modern_khanates",
+      "notes": "Round 2 PASS (SARAY_adm1_1800.png & qa_adm1_1800.png): 16 divisions with Junior/Middle/Senior Juzes, Turkmen steppes, Kara-Kyrgyz Tian Shan Confederacy, and unified Emirate of Bukhara, Khiva, Kokand and Durrani wilayats; bekliks moved to ADM2.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:25.040Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_early_modern_khanates",
+      "notes": "Round 2 PASS (SARAY_adm1_1880.png & qa_adm1_1880.png): 23 divisions (10/23 enumerated, 5.70M pop) with Russian Steppe/Turkestan oblasts, Transcaspian Military Dept, unified Emirate of Bukhara and Khiva, and labelled Afghan wilayats.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1880.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:25.150Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_imperial_1897",
+      "notes": "Round 2 PASS (SARAY_adm1_1900.png & qa_adm1_1900.png): 21 divisions (10/21 enumerated, 8.47M pop); Russian Steppe & Turkestan oblasts clean alongside unified Emirate of Bukhara, Khanate of Khiva and Afghan wilayats (bekliks cleanly at ADM2).",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:25.246Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_soviet_1924_1991",
+      "notes": "Round 2 PASS (SARAY_adm1_1930.png & qa_adm1_1930.png): 14 divisions (11/14 enumerated, 19.57M pop); Kazakh ASSR, Uzbek SSR, Turkmen SSR, Tajik SSR, Kara-Kalpak AO, Kirghiz ASSR (fixed) and labelled Afghan Turkestan + 4 wilayats.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1930.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:25.348Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_soviet_1924_1991",
+      "notes": "Round 2 PASS (SARAY_adm1_1950.png & qa_adm1_1950.png): 56 divisions (55/56 enumerated, 30.87M pop); restored Leninabad, Garm, Stalinabad, Kulyab, Akmolinsk, Kustanay, Semipalatinsk, Dzhambul, Kzyl-Orda, West & South Kazakhstan; Uzbek SSR holes resolved.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:25.441Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_soviet_1924_1991",
+      "notes": "Round 2 PASS (SARAY_adm1_1980.png & qa_adm1_1980.png): 75/75 enumerated (51.93M pop, null=0); accurate 1980 names (Kurgan-Tyube, RRS, Tselinograd, Dzhezkazgan, Mangyshlak, Uralsk, Kustanay, Semipalatinsk, Bukhara, Tashkent) with zero SSR voids.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:25.554Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_modern_post1991",
+      "notes": "Round 2 PASS (SARAY_adm1_2000.png & qa_adm1_2000.png): All 77/77 post-1991 ADM1 regions/provinces across KAZ (pre-2022), UZB, TKM, KGZ, TJK and AFG (32 pre-2004 provinces) delineated and enumerated (72.19M pop).",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:25.648Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_modern_post1991",
+      "notes": "Round 2 PASS (SARAY_adm1_2024.png & qa_adm1_2024.png): All 85/85 contemporary ADM1 regions (Abai, Jetisu, Ulytau, Shymkent, Daykundi, Panjshir) cleanly delineated and enumerated (124.47M pop).",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/SARAY_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:52.574Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_khanates_19c",
+      "notes": "Round 2 PASS (SARAY_adm2_1800.png & qa_adm2_1800.png): 37 divisions (35 raster units) properly containing Bukhara and Khiva bekliks (Bukhara, Karakul, Qarshi, Guzor, Nurata, Kunya-Urgench, Kungrad) at adm_level=2.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:52.678Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_khanates_19c",
+      "notes": "Round 2 PASS (SARAY_adm2_1880.png & qa_adm2_1880.png): 80 divisions (42/80 enumerated, 5.50M pop); Bukhara/Khiva bekliks now at ADM2, Mangyshlak (51k) and Krasnovodsk (40k) present, and all 4 Samarkand uezds (Dzhizak 157k, Katta-Kurgan 78k, Samarkand 241k, Khodzhent 131k) complete.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1880.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:52.782Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_imperial_1897_uezds",
+      "notes": "Round 2 PASS (SARAY_adm2_1900.png & qa_adm2_1900.png): 84 divisions (45/84 enumerated, 8.47M pop); all 45 Imperial 1897 uezds complete and enumerated alongside unenumerated Bukhara & Khiva bekliks at ADM2.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:52.884Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_modern_districts",
+      "notes": "Round 2 PASS (SARAY_adm2_2000.png & qa_adm2_2000.png): 505 Central Asian ADM2 districts (458/505 enumerated, 44.19M pop); post-2004 Afghan districts properly excluded pre-2004 and Uzbekistan districts enumerated.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:52.983Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_modern_districts",
+      "notes": "Round 2 PASS (SARAY_adm2_2024.png & qa_adm2_2024.png): 903 contemporary ADM2 districts across all 6 countries (879/903 enumerated, 113.61M pop) including 398 post-2004 Afghan districts in Dense Zoom.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/SARAY_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:53.088Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm3_modern_subdistricts",
+      "notes": "Round 2 PASS (SARAY_adm3_2000.png & qa_adm3_2000.png): 1,497 ADM3 subdistricts (1,229/1,497 enumerated, 9.98M pop) with Kyrgyzstan/Fergana Dense Zoom (488 units); partial coverage matches attested_partial.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm3/SARAY_adm3_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:53.197Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm3_modern_subdistricts",
+      "notes": "Round 2 PASS (SARAY_adm3_2024.png & qa_adm3_2024.png): 1,497 modern ADM3 subdistricts (1,303/1,497 enumerated, 15.24M pop) with dense KGZ aiyl aimaks and KAZ rural okrugs matching attested_partial.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm3/SARAY_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:53.305Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm1_modern_post1991",
+      "notes": "Round 2 raster QA PASS (qa_adm1_2024.png): Per-level ADM1 raster renders 85/85 enumerated units (pop=124,473,220, null=0) with clean Log10 density gradient and zero unenumerated voids.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:53.413Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm2_imperial_1897_uezds",
+      "notes": "Round 2 raster QA PASS (qa_adm2_1900.png): Per-level ADM2 raster renders 82 units (enum=45, null=37, pop=8,467,104) with complete 1897 Imperial uezds and unenumerated Bukhara/Khiva bekliks.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm2/qa_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:20:53.517Z",
+      "auditor_id": "a625220a-82ff-4b48-8a4d-30d2bd10c6d6",
+      "layer_id": "saray_adm3_modern_subdistricts",
+      "notes": "Round 2 raster QA PASS (qa_adm3_2024.png): Per-level ADM3 raster renders 1,378 units (enum=1,236, null=142, pop=15,236,144) consistent with attested_partial OSM/COD-AB coverage.",
+      "png": "histmap/1.data_raw/population_regional/SARAY/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "7e1e1fab-0182-40cd-82d9-4e5a06f60e72"
+}

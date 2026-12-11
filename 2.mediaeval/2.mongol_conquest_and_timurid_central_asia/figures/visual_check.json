@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "verified_at_gmt0": "2026-11-21T07:08:00Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_mongol_conquest_and_timurid_central_asia_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Albers vector map of 8 Mongol-Chagatai-Timurid territories with 1.750 sites: clear non-overlapping callouts locate Samarkand, Bukhara, Tashkent, Andijan, Sighnaq, Kunya-Urgench and Golden Horde port Saraishyk on the Lower Ural."
+    },
+    {
+      "file": "fig2_mongol_conquest_and_timurid_central_asia_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A sharp Mongol shock plunging from 6,95M (1219AD) to 3,9M (1250AD), Black Death dip at 1350AD (4,15M) and Timurid recovery to 5,4M (1500AD), alongside Panel B 1500AD shares led by Timurid Mawarannahr (1,3M) and Ferghana & Shash (1,24M)."
+    },
+    {
+      "file": "fig3_mongol_conquest_and_timurid_central_asia_density.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A Mongol-Chagatai-Timurid kriged intensity surface illustrating Timurid oasis recovery around Samarkand, Bukhara and Ferghana contrasted against depopulated Murgab, paired with Panel B regional density bars."
+    },
+    {
+      "file": "fig4_mongol_conquest_and_timurid_central_asia_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Panel A rank-size curve (n=1.750 sites) and Panel B top 12 Timurid and Ulus Jochi urban centres led by Samarkand, Bukhara, Kunya-Urgench, Shahrisabz, Tashkent, Saraishyk and Sighnaq with zero label clipping."
+    }
+  ],
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}
