@@ -1,188 +1,188 @@
 {
-  "active_domestic_catchments": 726,
-  "adm2_coverage_ratio": 0.9109,
+  "active_domestic_catchments": 741,
+  "adm2_coverage_ratio": 0.9297,
   "domestic_catchments": 797,
-  "domestic_site_count_unique_sum": 26914.723999999977,
-  "generated_at_gmt0": "2026-12-07T23:53:46.527Z",
+  "domestic_site_count_unique_sum": 27802.12199999998,
+  "generated_at_gmt0": "2026-12-12T06:43:09.972Z",
   "kriged_raster_stats": {
     "01_epipalaeolithic_mesolithic_early_neolithic": {
-      "active_cells": 33431,
+      "active_cells": 33838,
       "filename": "01_epipalaeolithic_mesolithic_early_neolithic.png",
-      "max_value": 0.086629,
-      "mean_value": 0.009029,
-      "p50_value": 0.006833,
-      "p90_value": 0.019303,
-      "p99_value": 0.03686,
-      "valid_mask_cells": 75922
+      "max_value": 0.088797,
+      "mean_value": 0.008934,
+      "p50_value": 0.006766,
+      "p90_value": 0.019051,
+      "p99_value": 0.03672,
+      "valid_mask_cells": 75170
     },
     "02_chalcolithic_namazga_sarazm_botai": {
-      "active_cells": 38400,
+      "active_cells": 38702,
       "filename": "02_chalcolithic_namazga_sarazm_botai.png",
-      "max_value": 0.410788,
-      "mean_value": 0.004232,
-      "p50_value": 0.002466,
-      "p90_value": 0.008293,
-      "p99_value": 0.027821,
-      "valid_mask_cells": 75922
+      "max_value": 0.408561,
+      "mean_value": 0.004198,
+      "p50_value": 0.002442,
+      "p90_value": 0.008224,
+      "p99_value": 0.027799,
+      "valid_mask_cells": 75170
     },
     "03_bronze_age_bmac_sintashta_andronovo": {
-      "active_cells": 46556,
+      "active_cells": 46780,
       "filename": "03_bronze_age_bmac_sintashta_andronovo.png",
-      "max_value": 3.164622,
-      "mean_value": 0.042883,
-      "p50_value": 0.025916,
-      "p90_value": 0.084397,
-      "p99_value": 0.303567,
-      "valid_mask_cells": 75922
+      "max_value": 3.247833,
+      "mean_value": 0.042554,
+      "p50_value": 0.02559,
+      "p90_value": 0.084506,
+      "p99_value": 0.295043,
+      "valid_mask_cells": 75170
     },
     "04_iron_age_saka_achaemenid_hellenistic": {
-      "active_cells": 48871,
+      "active_cells": 49101,
       "filename": "04_iron_age_saka_achaemenid_hellenistic.png",
-      "max_value": 5.582283,
-      "mean_value": 0.056164,
-      "p50_value": 0.028047,
-      "p90_value": 0.109501,
-      "p99_value": 0.522795,
-      "valid_mask_cells": 75922
+      "max_value": 5.380184,
+      "mean_value": 0.055379,
+      "p50_value": 0.026167,
+      "p90_value": 0.106893,
+      "p99_value": 0.553064,
+      "valid_mask_cells": 75170
     },
     "05_kushan_kangju_wusun_parthian_antiquity": {
-      "active_cells": 49969,
+      "active_cells": 50269,
       "filename": "05_kushan_kangju_wusun_parthian_antiquity.png",
-      "max_value": 11.997079,
-      "mean_value": 0.073172,
-      "p50_value": 0.032741,
-      "p90_value": 0.143458,
-      "p99_value": 0.78387,
-      "valid_mask_cells": 75922
+      "max_value": 10.97261,
+      "mean_value": 0.073058,
+      "p50_value": 0.029282,
+      "p90_value": 0.144939,
+      "p99_value": 0.852956,
+      "valid_mask_cells": 75170
     },
     "06_sogdian_turkic_early_islamic": {
-      "active_cells": 57664,
+      "active_cells": 57916,
       "filename": "06_sogdian_turkic_early_islamic.png",
-      "max_value": 7.609583,
-      "mean_value": 0.046715,
-      "p50_value": 0.018818,
-      "p90_value": 0.094347,
-      "p99_value": 0.512964,
-      "valid_mask_cells": 75922
+      "max_value": 7.965267,
+      "mean_value": 0.048564,
+      "p50_value": 0.018306,
+      "p90_value": 0.095746,
+      "p99_value": 0.569862,
+      "valid_mask_cells": 75170
     },
     "07_samanid_karakhanid_seljuk_khwarazmshah": {
-      "active_cells": 59181,
+      "active_cells": 59469,
       "filename": "07_samanid_karakhanid_seljuk_khwarazmshah.png",
-      "max_value": 6.936652,
-      "mean_value": 0.042198,
-      "p50_value": 0.016647,
-      "p90_value": 0.087069,
-      "p99_value": 0.457625,
-      "valid_mask_cells": 75922
+      "max_value": 7.670002,
+      "mean_value": 0.051637,
+      "p50_value": 0.017965,
+      "p90_value": 0.107163,
+      "p99_value": 0.582907,
+      "valid_mask_cells": 75170
     },
     "08_mongol_chagatai_timurid": {
-      "active_cells": 60351,
+      "active_cells": 60787,
       "filename": "08_mongol_chagatai_timurid.png",
-      "max_value": 9.719668,
-      "mean_value": 0.057104,
-      "p50_value": 0.0237,
-      "p90_value": 0.124202,
-      "p99_value": 0.55192,
-      "valid_mask_cells": 75922
+      "max_value": 10.635571,
+      "mean_value": 0.06694,
+      "p50_value": 0.02382,
+      "p90_value": 0.146677,
+      "p99_value": 0.711858,
+      "valid_mask_cells": 75170
     },
     "09_uzbek_khanates_kazakh_zhuzes": {
-      "active_cells": 61739,
+      "active_cells": 61929,
       "filename": "09_uzbek_khanates_kazakh_zhuzes.png",
-      "max_value": 1.666701,
-      "mean_value": 0.014087,
-      "p50_value": 0.005199,
-      "p90_value": 0.028458,
-      "p99_value": 0.150789,
-      "valid_mask_cells": 75922
+      "max_value": 6.052647,
+      "mean_value": 0.038244,
+      "p50_value": 0.013537,
+      "p90_value": 0.075982,
+      "p99_value": 0.451942,
+      "valid_mask_cells": 75170
     }
   },
   "median_voronoi_radius_km": 39.1,
   "p90_voronoi_radius_km": 53.07,
-  "raw_tau1_dimensionless": 1.5316,
+  "raw_tau1_dimensionless": 1.5288,
   "residual_kriging_wls_betas": {
     "01_epipalaeolithic_mesolithic_early_neolithic": {
-      "beta_0_hab": 0.1848,
+      "beta_0_hab": 0.1829,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.1048,
-      "beta_3_fluvial": 0.091,
-      "beta_4_coastal": 0.1047
+      "beta_2_eco": 0.1038,
+      "beta_3_fluvial": 0.0904,
+      "beta_4_coastal": 0.1001
     },
     "02_chalcolithic_namazga_sarazm_botai": {
-      "beta_0_hab": 0.0883,
+      "beta_0_hab": 0.0858,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0916,
-      "beta_3_fluvial": 0.0778,
-      "beta_4_coastal": 0.0998
+      "beta_2_eco": 0.0903,
+      "beta_3_fluvial": 0.0773,
+      "beta_4_coastal": 0.0944
     },
     "03_bronze_age_bmac_sintashta_andronovo": {
-      "beta_0_hab": 0.0787,
+      "beta_0_hab": 0.0778,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0865,
-      "beta_3_fluvial": 0.0783,
-      "beta_4_coastal": 0.0998
+      "beta_2_eco": 0.0854,
+      "beta_3_fluvial": 0.0778,
+      "beta_4_coastal": 0.0937
     },
     "04_iron_age_saka_achaemenid_hellenistic": {
       "beta_0_hab": 0.0457,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0739,
-      "beta_3_fluvial": 0.0743,
-      "beta_4_coastal": 0.0985
+      "beta_2_eco": 0.0729,
+      "beta_3_fluvial": 0.0738,
+      "beta_4_coastal": 0.0911
     },
     "05_kushan_kangju_wusun_parthian_antiquity": {
-      "beta_0_hab": 0.0439,
+      "beta_0_hab": 0.0446,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0694,
-      "beta_3_fluvial": 0.077,
-      "beta_4_coastal": 0.0981
+      "beta_2_eco": 0.0682,
+      "beta_3_fluvial": 0.0771,
+      "beta_4_coastal": 0.0916
     },
     "06_sogdian_turkic_early_islamic": {
-      "beta_0_hab": 0.0266,
+      "beta_0_hab": 0.0287,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0721,
-      "beta_3_fluvial": 0.0694,
-      "beta_4_coastal": 0.0959
+      "beta_2_eco": 0.0716,
+      "beta_3_fluvial": 0.068,
+      "beta_4_coastal": 0.0885
     },
     "07_samanid_karakhanid_seljuk_khwarazmshah": {
-      "beta_0_hab": 0.0204,
+      "beta_0_hab": 0.0247,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0739,
-      "beta_3_fluvial": 0.0641,
-      "beta_4_coastal": 0.0946
+      "beta_2_eco": 0.0751,
+      "beta_3_fluvial": 0.0609,
+      "beta_4_coastal": 0.0865
     },
     "08_mongol_chagatai_timurid": {
-      "beta_0_hab": 0.0183,
+      "beta_0_hab": 0.0232,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0773,
-      "beta_3_fluvial": 0.0604,
-      "beta_4_coastal": 0.0936
+      "beta_2_eco": 0.0797,
+      "beta_3_fluvial": 0.0564,
+      "beta_4_coastal": 0.085
     },
     "09_uzbek_khanates_kazakh_zhuzes": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0669,
-      "beta_3_fluvial": 0.0393,
-      "beta_4_coastal": 0.0852
+      "beta_2_eco": 0.0764,
+      "beta_3_fluvial": 0.0468,
+      "beta_4_coastal": 0.0799
     }
   },
-  "tau1_dimensionless": 1.35,
-  "tau2_dimensionless": 2.9025,
+  "tau1_dimensionless": 1.3492,
+  "tau2_dimensionless": 2.9008,
   "urban_mask_applied": true,
   "urban_mask_buffer_radius": 2,
-  "valid_cells": 75922,
+  "valid_cells": 75170,
   "variogram_models": {
     "01_epipalaeolithic_mesolithic_early_neolithic": {
       "c0_nugget": 0.000003,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 59.78,
+      "effective_short_range_km": 59.76,
       "empirical_gammas": [
         0.000014,
         0.000014,
-        0.000046,
-        0.000045,
         0.000047,
-        0.000056,
-        0.000061,
+        0.000046,
+        0.000048,
+        0.000057,
+        0.000062,
         0.000061,
         0.000068
       ],
@@ -200,13 +200,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5287,
+      "raw_tau1_dimensionless": 1.5283,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.1848,
+        "beta_0_hab": 0.1829,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.1048,
-        "beta_3_fluvial": 0.091,
-        "beta_4_coastal": 0.1047
+        "beta_2_eco": 0.1038,
+        "beta_3_fluvial": 0.0904,
+        "beta_4_coastal": 0.1001
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.35,
@@ -216,17 +216,17 @@
       "c0_nugget": 0.000002,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 64.04,
+      "effective_short_range_km": 63.65,
       "empirical_gammas": [
         0.000001,
         0.000001,
-        0.000026,
+        0.000027,
         0.000033,
-        0.000031,
-        0.000036,
-        0.000036,
-        0.00004,
-        0.000042
+        0.000032,
+        0.000037,
+        0.000037,
+        0.000041,
+        0.000043
       ],
       "empirical_u_lags": [
         0.8397,
@@ -242,13 +242,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6377,
+      "raw_tau1_dimensionless": 1.6277,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0883,
+        "beta_0_hab": 0.0858,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0916,
-        "beta_3_fluvial": 0.0778,
-        "beta_4_coastal": 0.0998
+        "beta_2_eco": 0.0903,
+        "beta_3_fluvial": 0.0773,
+        "beta_4_coastal": 0.0944
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.35,
@@ -258,17 +258,17 @@
       "c0_nugget": 0.000015,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 59.96,
+      "effective_short_range_km": 60.44,
       "empirical_gammas": [
         0.000099,
         0.000099,
-        0.000194,
-        0.000193,
-        0.000251,
-        0.000273,
-        0.000305,
-        0.000321,
-        0.000346
+        0.000198,
+        0.000198,
+        0.000258,
+        0.00028,
+        0.000313,
+        0.000327,
+        0.000353
       ],
       "empirical_u_lags": [
         0.8397,
@@ -284,33 +284,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5335,
+      "raw_tau1_dimensionless": 1.5457,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0787,
+        "beta_0_hab": 0.0778,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0865,
-        "beta_3_fluvial": 0.0783,
-        "beta_4_coastal": 0.0998
+        "beta_2_eco": 0.0854,
+        "beta_3_fluvial": 0.0778,
+        "beta_4_coastal": 0.0937
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "04_iron_age_saka_achaemenid_hellenistic": {
-      "c0_nugget": 0.000022,
+      "c0_nugget": 0.000023,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 60.4,
+      "effective_short_range_km": 60.22,
       "empirical_gammas": [
-        0.000158,
-        0.000158,
-        0.00027,
-        0.000278,
-        0.000375,
-        0.000401,
-        0.000456,
-        0.000488,
-        0.000526
+        0.000171,
+        0.000171,
+        0.000274,
+        0.00029,
+        0.00039,
+        0.000415,
+        0.00047,
+        0.000498,
+        0.000539
       ],
       "empirical_u_lags": [
         0.8397,
@@ -326,201 +326,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5445,
+      "raw_tau1_dimensionless": 1.5399,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.0457,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0739,
-        "beta_3_fluvial": 0.0743,
-        "beta_4_coastal": 0.0985
+        "beta_2_eco": 0.0729,
+        "beta_3_fluvial": 0.0738,
+        "beta_4_coastal": 0.0911
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "05_kushan_kangju_wusun_parthian_antiquity": {
-      "c0_nugget": 0.000138,
+      "c0_nugget": 0.000037,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 66.87,
+      "effective_short_range_km": 60.49,
       "empirical_gammas": [
-        0.00031,
-        0.00031,
-        0.000368,
-        0.000433,
-        0.000574,
-        0.000585,
-        0.000653,
-        0.000731,
-        0.000825
-      ],
-      "empirical_u_lags": [
-        0.8397,
-        1.303,
-        1.8038,
-        2.5453,
-        3.5894,
-        4.9044,
-        6.7524,
-        9.3565,
-        12.7037
-      ],
-      "eta_nugget_ratio": 0.1837,
-      "nugget_to_sill_ratio": 0.1552,
-      "raw_nugget_to_sill_ratio": 0.1552,
-      "raw_tau1_dimensionless": 1.7101,
-      "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0439,
-        "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0694,
-        "beta_3_fluvial": 0.077,
-        "beta_4_coastal": 0.0981
-      },
-      "residual_r2": 0.9892,
-      "tau1_dimensionless": 1.35,
-      "tau2_dimensionless": 2.9025
-    },
-    "06_sogdian_turkic_early_islamic": {
-      "c0_nugget": 0.000127,
-      "c1_weight": 0.8,
-      "c2_weight": 0.2,
-      "effective_short_range_km": 69.08,
-      "empirical_gammas": [
-        0.00022,
-        0.00022,
-        0.000269,
-        0.0003,
-        0.000415,
-        0.000429,
-        0.000473,
-        0.000535,
-        0.000619
-      ],
-      "empirical_u_lags": [
-        0.8397,
-        1.303,
-        1.8038,
-        2.5453,
-        3.5894,
-        4.9044,
-        6.7524,
-        9.3565,
-        12.7037
-      ],
-      "eta_nugget_ratio": 0.2218,
-      "nugget_to_sill_ratio": 0.1815,
-      "raw_nugget_to_sill_ratio": 0.1815,
-      "raw_tau1_dimensionless": 1.7667,
-      "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0266,
-        "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0721,
-        "beta_3_fluvial": 0.0694,
-        "beta_4_coastal": 0.0959
-      },
-      "residual_r2": 0.9861,
-      "tau1_dimensionless": 1.35,
-      "tau2_dimensionless": 2.9025
-    },
-    "07_samanid_karakhanid_seljuk_khwarazmshah": {
-      "c0_nugget": 0.000029,
-      "c1_weight": 0.8,
-      "c2_weight": 0.2,
-      "effective_short_range_km": 60.22,
-      "empirical_gammas": [
-        0.00017,
-        0.00017,
-        0.000256,
-        0.000259,
-        0.000363,
-        0.000384,
-        0.000433,
-        0.000491,
-        0.000578
-      ],
-      "empirical_u_lags": [
-        0.8397,
-        1.303,
-        1.8038,
-        2.5453,
-        3.5894,
-        4.9044,
-        6.7524,
-        9.3565,
-        12.7037
-      ],
-      "eta_nugget_ratio": 0.0417,
-      "nugget_to_sill_ratio": 0.04,
-      "raw_nugget_to_sill_ratio": 0.0395,
-      "raw_tau1_dimensionless": 1.5401,
-      "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0204,
-        "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0739,
-        "beta_3_fluvial": 0.0641,
-        "beta_4_coastal": 0.0946
-      },
-      "residual_r2": 0.9994,
-      "tau1_dimensionless": 1.35,
-      "tau2_dimensionless": 2.9025
-    },
-    "08_mongol_chagatai_timurid": {
-      "c0_nugget": 0.000125,
-      "c1_weight": 0.8,
-      "c2_weight": 0.2,
-      "effective_short_range_km": 63.29,
-      "empirical_gammas": [
-        0.000307,
-        0.000307,
-        0.000425,
-        0.000435,
-        0.000622,
-        0.000649,
-        0.000711,
-        0.000821,
-        0.000933
-      ],
-      "empirical_u_lags": [
-        0.8397,
-        1.303,
-        1.8038,
-        2.5453,
-        3.5894,
-        4.9044,
-        6.7524,
-        9.3565,
-        12.7037
-      ],
-      "eta_nugget_ratio": 0.1438,
-      "nugget_to_sill_ratio": 0.1258,
-      "raw_nugget_to_sill_ratio": 0.1258,
-      "raw_tau1_dimensionless": 1.6184,
-      "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0183,
-        "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0773,
-        "beta_3_fluvial": 0.0604,
-        "beta_4_coastal": 0.0936
-      },
-      "residual_r2": 0.9942,
-      "tau1_dimensionless": 1.35,
-      "tau2_dimensionless": 2.9025
-    },
-    "09_uzbek_khanates_kazakh_zhuzes": {
-      "c0_nugget": 0.000012,
-      "c1_weight": 0.8,
-      "c2_weight": 0.2,
-      "effective_short_range_km": 57.13,
-      "empirical_gammas": [
-        0.00008,
-        0.00008,
-        0.000138,
-        0.000122,
-        0.000172,
-        0.000181,
-        0.000218,
-        0.000251,
-        0.000278
+        0.000287,
+        0.000287,
+        0.000382,
+        0.000457,
+        0.000609,
+        0.00063,
+        0.000695,
+        0.00076,
+        0.000848
       ],
       "empirical_u_lags": [
         0.8397,
@@ -536,17 +368,185 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.461,
+      "raw_tau1_dimensionless": 1.5469,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0446,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0682,
+        "beta_3_fluvial": 0.0771,
+        "beta_4_coastal": 0.0916
+      },
+      "residual_r2": 0.9993,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "06_sogdian_turkic_early_islamic": {
+      "c0_nugget": 0.00003,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 61.39,
+      "empirical_gammas": [
+        0.000193,
+        0.000193,
+        0.000296,
+        0.000324,
+        0.000452,
+        0.00047,
+        0.000517,
+        0.000573,
+        0.000648
+      ],
+      "empirical_u_lags": [
+        0.8397,
+        1.303,
+        1.8038,
+        2.5453,
+        3.5894,
+        4.9044,
+        6.7524,
+        9.3565,
+        12.7037
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5698,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0287,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0716,
+        "beta_3_fluvial": 0.068,
+        "beta_4_coastal": 0.0885
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "07_samanid_karakhanid_seljuk_khwarazmshah": {
+      "c0_nugget": 0.000037,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 56.53,
+      "empirical_gammas": [
+        0.000223,
+        0.000223,
+        0.000339,
+        0.00035,
+        0.000472,
+        0.000474,
+        0.000535,
+        0.000577,
+        0.000656
+      ],
+      "empirical_u_lags": [
+        0.8397,
+        1.303,
+        1.8038,
+        2.5453,
+        3.5894,
+        4.9044,
+        6.7524,
+        9.3565,
+        12.7037
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0.0051,
+      "raw_tau1_dimensionless": 1.4457,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0247,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0751,
+        "beta_3_fluvial": 0.0609,
+        "beta_4_coastal": 0.0865
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "08_mongol_chagatai_timurid": {
+      "c0_nugget": 0.000256,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 64.44,
+      "empirical_gammas": [
+        0.000407,
+        0.000407,
+        0.000503,
+        0.000543,
+        0.000729,
+        0.000741,
+        0.000804,
+        0.000879,
+        0.000975
+      ],
+      "empirical_u_lags": [
+        0.8397,
+        1.303,
+        1.8038,
+        2.5453,
+        3.5894,
+        4.9044,
+        6.7524,
+        9.3565,
+        12.7037
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.222,
+      "raw_tau1_dimensionless": 1.6478,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0232,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0797,
+        "beta_3_fluvial": 0.0564,
+        "beta_4_coastal": 0.085
+      },
+      "residual_r2": 0.9803,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "09_uzbek_khanates_kazakh_zhuzes": {
+      "c0_nugget": 0.000032,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 52.52,
+      "empirical_gammas": [
+        0.000225,
+        0.000225,
+        0.000342,
+        0.000321,
+        0.00045,
+        0.000431,
+        0.00048,
+        0.0005,
+        0.00055
+      ],
+      "empirical_u_lags": [
+        0.8397,
+        1.303,
+        1.8038,
+        2.5453,
+        3.5894,
+        4.9044,
+        6.7524,
+        9.3565,
+        12.7037
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.3431,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0669,
-        "beta_3_fluvial": 0.0393,
-        "beta_4_coastal": 0.0852
+        "beta_2_eco": 0.0764,
+        "beta_3_fluvial": 0.0468,
+        "beta_4_coastal": 0.0799
       },
       "residual_r2": 0.9995,
-      "tau1_dimensionless": 1.35,
-      "tau2_dimensionless": 2.9025
+      "tau1_dimensionless": 1.3431,
+      "tau2_dimensionless": 2.8876
     }
   },
   "wls_covariates_active": true,
@@ -610,37 +610,37 @@
   "arch_crowd_share": 0,
   "arch_regional_share": 1,
   "polaris_frontier_harmonisation": {
-    "elapsed_seconds": 96.08,
+    "elapsed_seconds": 120.77,
     "harmonised_years": 50,
     "probe_years": {
       "y_1000": {
-        "med_abs_log10": 0.0791,
-        "med_signed_log10": 0.014,
-        "p90_abs_log10": 0.5024,
+        "med_abs_log10": 0.0587,
+        "med_signed_log10": 0.0068,
+        "p90_abs_log10": 0.4891,
         "w_yr": 1
       },
       "y_1200": {
-        "med_abs_log10": 0.0695,
-        "med_signed_log10": 0.0178,
-        "p90_abs_log10": 0.4955,
+        "med_abs_log10": 0.0702,
+        "med_signed_log10": 0.0177,
+        "p90_abs_log10": 0.4896,
         "w_yr": 1
       },
       "y_1500": {
-        "med_abs_log10": 0.2009,
-        "med_signed_log10": 0.1728,
-        "p90_abs_log10": 0.6271,
+        "med_abs_log10": 0.2008,
+        "med_signed_log10": 0.1733,
+        "p90_abs_log10": 0.6092,
         "w_yr": 1
       },
       "y_1700": {
-        "med_abs_log10": 0.1386,
-        "med_signed_log10": 0.0907,
-        "p90_abs_log10": 0.6633,
+        "med_abs_log10": 0.1787,
+        "med_signed_log10": 0.1608,
+        "p90_abs_log10": 0.7297,
         "w_yr": 1
       },
       "y_1900": {
-        "med_abs_log10": 0.1776,
-        "med_signed_log10": -0.0275,
-        "p90_abs_log10": 0.6187,
+        "med_abs_log10": 0.1779,
+        "med_signed_log10": -0.0297,
+        "p90_abs_log10": 0.6058,
         "w_yr": 1
       }
     }
