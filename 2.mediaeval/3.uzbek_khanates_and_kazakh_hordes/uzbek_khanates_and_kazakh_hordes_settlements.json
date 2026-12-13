@@ -56,6 +56,8 @@
       "1600": 67400,
       "1650": 61600,
       "1700": 46200,
+      "1720": 38500,
+      "1725": 25200,
       "1750": 4200,
       "1800": 18500,
       "1850": 26400,
@@ -70,7 +72,9 @@
       "E. Schuyler (1876)",
       "1897 Russian Imperial Census (55,128)",
       "W. Barthold (1962)",
-      "W. Holzwarth (2006)"
+      "W. Holzwarth (2006)",
+      "SHK_S55_Perdue2005",
+      "SHK_S55_Levi2017"
     ],
     "other_names": [
       "Samarcanda",
@@ -81,7 +85,10 @@
       "Samarkand",
       "Samarqand"
     ],
-    "evidence_basis": "Historic Timurid and Shaybanid metropolis; suffered near-total depopulation during the 1720s-1770s nomadic invasions (~4,200 in 1750 per W. Holzwarth and Bukharan chronicles when Registan madrasas stood largely empty prior to Emir Shah Murad's 1785 resettlement); recovered smoothly to ~18,500 by 1800 (15 years post-resettlement) and 26,400-29,200 in 1850-1860 in line with Khanikov (1841: 25,000-30,000) and Fedchenko (1869: ~30,000)."
+    "evidence_basis": "Historic Timurid and Shaybanid metropolis; suffered near-total depopulation during the 1720s-1770s nomadic invasions (~4,200 in 1750 per W. Holzwarth and Bukharan chronicles when Registan madrasas stood largely empty prior to Emir Shah Murad's 1785 resettlement); recovered smoothly to ~18,500 by 1800 (15 years post-resettlement) and 26,400-29,200 in 1850-1860 in line with Khanikov (1841: 25,000-30,000) and Fedchenko (1869: ~30,000).",
+    "_shock_years": [
+      1725
+    ]
   },
   "Qarshi-Uzbekistan": {
     "name": "Karshi",
@@ -2841,6 +2848,9 @@
       "1600": 39800,
       "1650": 34500,
       "1700": 36200,
+      "1720": 36500,
+      "1725": 27400,
+      "1730": 29800,
       "1750": 34800,
       "1800": 58400,
       "1850": 74600,
@@ -2853,7 +2863,9 @@
       "Scott C. Levi, The Rise and Fall of Khoqand, 1709-1876 (2017)",
       "Eugene Schuyler, Turkistan (1876)",
       "Lev F. Kostenko, Turkestanskii Krai (1880)",
-      "1897 Russian Imperial Census (Vol. LXXXVI, Syr-Darya Oblast)"
+      "1897 Russian Imperial Census (Vol. LXXXVI, Syr-Darya Oblast)",
+      "SHK_S55_Perdue2005",
+      "SHK_S55_Levi2017"
     ],
     "other_names": [
       "Chach",
@@ -2865,7 +2877,10 @@
       "Tashkand",
       "Tashkent"
     ],
-    "evidence_basis": "Major Shaybanid appanage capital (Suyunch Khoja, Barak Khan) reduced by the 1582 Bukharan siege and 1598-1748 Kazakh/Dzungar contests; expanded rapidly under Yunus Khoja's independent city-state (1784-1809) and Kokand rule to ~75,000-82,000 at Chernyayev's 1865 capture (155,673 in the 1897 Imperial Census)."
+    "evidence_basis": "Major Shaybanid appanage capital (Suyunch Khoja, Barak Khan) reduced by the 1582 Bukharan siege and 1598-1748 Kazakh/Dzungar contests; expanded rapidly under Yunus Khoja's independent city-state (1784-1809) and Kokand rule to ~75,000-82,000 at Chernyayev's 1865 capture (155,673 in the 1897 Imperial Census).",
+    "_shock_years": [
+      1725
+    ]
   },
   "Kokand-Uzbekistan": {
     "name": "Khoqand",
@@ -4360,6 +4375,9 @@
       "1600": 23600,
       "1650": 24200,
       "1700": 21500,
+      "1720": 20800,
+      "1725": 12600,
+      "1730": 13200,
       "1750": 11400,
       "1800": 10800,
       "1850": 9450,
@@ -4371,7 +4389,9 @@
       "Yuri Bregel, An Historical Atlas of Central Asia (2003)",
       "Karl Baipakov, Srednevekovye goroda Kazakhstana na Velikom Shelkovom puti (1998)",
       "Lev F. Kostenko, Turkestanskii Krai (1880)",
-      "1897 Russian Imperial Census (Vol. LXXXVI, Syr-Darya Oblast)"
+      "1897 Russian Imperial Census (Vol. LXXXVI, Syr-Darya Oblast)",
+      "SHK_S55_Perdue2005",
+      "SHK_S55_Levi2017"
     ],
     "other_names": [
       "Yasi",
@@ -4383,7 +4403,10 @@
       "Turkistan",
       "Turkestan"
     ],
-    "evidence_basis": "Still called Yasi in Ruzbihan's 1509 chronicle before transitioning to Turkistan by the mid-16th century as political and spiritual capital of the Kazakh Khanate (Khoja Ahmad Yasawi mausoleum); severely depopulated in the 1723 Dzungar invasion and stood near ~8,500-9,000 at Russian capture on 12 June 1864 (11,253 in 1897)."
+    "evidence_basis": "Still called Yasi in Ruzbihan's 1509 chronicle before transitioning to Turkistan by the mid-16th century as political and spiritual capital of the Kazakh Khanate (Khoja Ahmad Yasawi mausoleum); severely depopulated in the 1723 Dzungar invasion and stood near ~8,500-9,000 at Russian capture on 12 June 1864 (11,253 in 1897).",
+    "_shock_years": [
+      1725
+    ]
   },
   "Sighnaq-Kazakhstan": {
     "name": "Sighnaq",
@@ -4539,6 +4562,9 @@
       "1600": 4740,
       "1650": 4450,
       "1700": 3680,
+      "1720": 3790,
+      "1725": 2880,
+      "1730": 3050,
       "1750": 3950,
       "1800": 5920,
       "1850": 8150,
@@ -4549,7 +4575,9 @@
       "Karl Baipakov, Srednevekovye goroda Kazakhstana na Velikom Shelkovom puti (1998)",
       "Scott C. Levi, The Rise and Fall of Khoqand, 1709-1876 (2017)",
       "Lev F. Kostenko, Turkestanskii Krai (1880)",
-      "1897 Russian Imperial Census (Vol. LXXXVI, Syr-Darya Oblast)"
+      "1897 Russian Imperial Census (Vol. LXXXVI, Syr-Darya Oblast)",
+      "SHK_S55_Perdue2005",
+      "SHK_S55_Levi2017"
     ],
     "other_names": [
       "Shymkent",
@@ -4559,7 +4587,11 @@
       "چمکند",
       "Chimkent"
     ],
-    "evidence_basis": "Secondary caravan market town subordinate to Sayram in the 16th-17th centuries; rose rapidly as Kokand's main northern citadel defending the Tashkent-Syr Darya highway before Chernyayev stormed it on 22 September 1864 (11,194 in 1897). Retains Shymkent urban-area coordinates [42.3417, 69.5901] (15.52 km WNW of distinct historic Sayram, ~4 km north of the old Shym Qala citadel) to avoid sub-15 km spatial collision."
+    "evidence_basis": "Secondary caravan market town subordinate to Sayram in the 16th-17th centuries; rose rapidly as Kokand's main northern citadel defending the Tashkent-Syr Darya highway before Chernyayev stormed it on 22 September 1864 (11,194 in 1897). Retains Shymkent urban-area coordinates [42.3417, 69.5901] (15.52 km WNW of distinct historic Sayram, ~4 km north of the old Shym Qala citadel) to avoid sub-15 km spatial collision.",
+    "_shock_years": [
+      1724,
+      1725
+    ]
   },
   "Sozaq-Kazakhstan": {
     "name": "Suzak",

@@ -8,11 +8,23 @@
       69.2797
     ],
     "population": {
+      "1917": 248000,
+      "1919": 214500,
+      "1920": 221000,
       "1926": 323613,
-      "1939": 556000
+      "1931": 421800,
+      "1933": 491000,
+      "1939": 550000,
+      "1941": 605000,
+      "1943": 750000,
+      "1945": 700000
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1939",
+      "W4_CentralAsia_Evac",
+      "SHK_S91_Buttino1990",
+      "SHK_S91_Morrison2020"
     ],
     "other_names": [
       "Daskent",
@@ -21,6 +33,12 @@
       "Lithopolis",
       "TAS",
       "Ташкент"
+    ],
+    "definition": "Tashkent city-proper municipal boundary",
+    "_shock_years": [
+      1917,
+      1919,
+      1920
     ]
   },
   "Almaty-Kazakhstan": {
@@ -32,10 +50,23 @@
       76.8897
     ],
     "population": {
-      "1926": 45385
+      "1917": 33400,
+      "1919": 29800,
+      "1920": 31200,
+      "1926": 45385,
+      "1931": 105500,
+      "1933": 170000,
+      "1939": 221636,
+      "1942": 315000,
+      "1943": 340000,
+      "1945": 315000
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1939",
+      "W4_CentralAsia_Evac",
+      "SHK_S91_Morrison2020",
+      "SHK_S91_Buttino1990"
     ],
     "foundation_year": 1854,
     "other_names": [
@@ -45,6 +76,12 @@
       "Almata",
       "Almati",
       "Алма-Ата"
+    ],
+    "definition": "Alma-Ata (Almaty) city-proper municipal boundary",
+    "_shock_years": [
+      1917,
+      1919,
+      1920
     ]
   },
   "Astana-Kazakhstan": {
@@ -59,10 +96,14 @@
       "1920": 10882,
       "1923": 10687,
       "1926": 12781,
+      "1930": 19067,
+      "1932": 17500,
+      "1933": 16400,
       "1939": 33209
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "SHK_S95_Cameron2018"
     ],
     "foundation_year": 1830,
     "other_names": [
@@ -72,6 +113,10 @@
       "Akmolinsk",
       "Aqmola",
       "Астана"
+    ],
+    "_shock_years": [
+      1932,
+      1933
     ]
   },
   "Bishkek-Kyrgyzstan": {
@@ -83,12 +128,22 @@
       74.5698
     ],
     "population": {
+      "1917": 12400,
+      "1919": 11200,
+      "1920": 11800,
       "1923": 23071,
       "1926": 36599,
-      "1939": 92783
+      "1939": 92783,
+      "1942": 128000,
+      "1943": 138000,
+      "1945": 135000
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1939",
+      "W4_CentralAsia_Evac",
+      "SHK_S91_Morrison2020",
+      "SHK_S91_Buttino1990"
     ],
     "foundation_year": 1825,
     "other_names": [
@@ -97,6 +152,12 @@
       "Bischkek",
       "Bishkek osh",
       "Бишкек"
+    ],
+    "definition": "Frunze (Bishkek) city-proper municipal boundary",
+    "_shock_years": [
+      1917,
+      1919,
+      1920
     ]
   },
   "Shymkent-Kazakhstan": {
@@ -134,10 +195,15 @@
       "1926": 5607,
       "1929": 7298,
       "1933": 18245,
-      "1939": 45612
+      "1939": 82597,
+      "1942": 105000,
+      "1943": 112000,
+      "1945": 108000
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1939",
+      "W4_CentralAsia_Evac"
     ],
     "foundation_year": 1924,
     "other_names": [
@@ -147,7 +213,8 @@
       "Douchanbe",
       "Douchanbé",
       "Душанбе"
-    ]
+    ],
+    "definition": "Stalinabad (Dushanbe) city-proper municipal boundary"
   },
   "Ashgabat-Turkmenistan": {
     "name": "Ashgabat",
@@ -161,10 +228,14 @@
       "1920": 25811,
       "1923": 33636,
       "1926": 51593,
-      "1939": 126635
+      "1939": 126635,
+      "1943": 140000,
+      "1945": 138000
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1939",
+      "W4_CentralAsia_Evac"
     ],
     "foundation_year": 1881,
     "other_names": [
@@ -174,7 +245,8 @@
       "Aschabad",
       "Aschabadas",
       "Ашхабад"
-    ]
+    ],
+    "definition": "Ashgabat city-proper municipal boundary"
   },
   "Namangan-Uzbekistan": {
     "name": "Namangan",
@@ -407,10 +479,14 @@
       "1920": 44600,
       "1923": 56436,
       "1926": 56884,
+      "1930": 73129,
+      "1932": 65800,
+      "1933": 61500,
       "1939": 109681
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "SHK_S95_Cameron2018"
     ],
     "foundation_year": 1718,
     "other_names": [
@@ -420,6 +496,10 @@
       "Semej",
       "Semeja",
       "Семей"
+    ],
+    "_shock_years": [
+      1932,
+      1933
     ]
   },
   "Nukus-Uzbekistan": {
@@ -754,10 +834,15 @@
       "1920": 17970,
       "1923": 17811,
       "1926": 21788,
+      "1930": 21200,
+      "1932": 14800,
+      "1933": 11200,
       "1939": 11882
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "SHK_S95_Cameron2018",
+      "SHK_S95_DaviesWheatcroft2009"
     ],
     "other_names": [
       "Tuerkistan",
@@ -766,6 +851,10 @@
       "Turkiston",
       "Туркестан",
       "Түркістан"
+    ],
+    "_shock_years": [
+      1932,
+      1933
     ]
   },
   "Turkmenabat-Turkmenistan": {
@@ -1425,12 +1514,17 @@
       78.3936
     ],
     "population": {
+      "1917": 6400,
+      "1919": 6150,
+      "1920": 6850,
       "1923": 10779,
       "1926": 13362,
       "1939": 21193
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "SHK_S91_Chokobaeva2017",
+      "SHK_S91_Buttino1990"
     ],
     "foundation_year": 1869,
     "other_names": [
@@ -1440,6 +1534,10 @@
       "Karakoł",
       "Кара-Куль",
       "Каракол"
+    ],
+    "_shock_years": [
+      1917,
+      1919
     ]
   },
   "Guliston-Uzbekistan": {

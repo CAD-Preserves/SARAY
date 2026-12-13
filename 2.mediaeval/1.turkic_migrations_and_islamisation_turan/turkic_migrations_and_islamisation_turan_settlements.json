@@ -8,7 +8,8 @@
       62.19
     ],
     "population": {
-      "500": 60000,
+      "500": 44000,
+      "550": 56000,
       "650": 75000,
       "800": 95000,
       "950": 115000,
@@ -16,7 +17,12 @@
       "1200": 150000
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "SHK_S22_Litvinsky1996",
+      "SHK_S22_Maas2015"
+    ],
+    "_shock_years": [
+      500
     ]
   },
   "Samarkand-Uzbekistan": {
@@ -32,15 +38,23 @@
       "650": 65000,
       "800": 70000,
       "950": 95000,
+      "1030": 78000,
+      "1068": 71000,
       "1100": 110000,
       "1150": 16099,
       "1200": 120000
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "SHK_S30_Ellenblum2012",
+      "SHK_S30_Bulliet2009"
     ],
     "other_names": [
       "Samarkand"
+    ],
+    "_shock_years": [
+      1030,
+      1068
     ]
   },
   "Tashkent-Uzbekistan": {

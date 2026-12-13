@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0_adm123_attestation",
   "region": "SARAY",
-  "updated_at_utc": "2026-12-07T04:10:49Z",
+  "updated_at_utc": "2026-12-12T14:55:25Z",
   "entries": [
     {
       "year_start": -10000,
@@ -47,9 +47,9 @@
       "year_start": 1867,
       "year_end": 1924,
       "adm1": "attested",
-      "adm2": "attested",
+      "adm2": "attested_partial",
       "adm3": "unattested",
-      "reason": "Russian Turkestan & Steppe General-Governorate oblasts (Imperiia 1897 HGIS) + Bukhara/Khiva/Afghanistan provinces at ADM1; 45 Russian Empire uezds (georeferenced Wikimedia 1897 SVG clipped to Imperiia 1897 oblasts with exact 1897 Census totals) plus Bukhara beks & Khiva bekstvos at ADM2; rural volosti (ADM3) lack complete vector boundaries."
+      "reason": "Russian Turkestan & Steppe oblasts (1897 Census–1913 Yearbook) and Turkestan ASSR (1920 Census) at ADM1; 45 Russian Empire uezds directly enumerated in the 1897 Census at ADM2 (mapped to 1900 without ratio scaling); pre-1897 (1870–1890) and 1910–1920 ADM2 backcasts/extrapolations cleared to unenumerated_boundaries_only."
     },
     {
       "year_start": 1925,
@@ -71,9 +71,9 @@
       "year_start": 1992,
       "year_end": 2026,
       "adm1": "attested",
-      "adm2": "attested",
+      "adm2": "attested_partial",
       "adm3": "attested_partial",
-      "reason": "Complete ADM1 (77-85 regions/provinces) & post-Soviet ADM2 across KAZ, UZB, TKM, KGZ, TJK (1992-2026) and Afghanistan (398 districts attested 2004-2026) with Bureau of National Statistics, Stat.uz, NSC KGZ, TajStat, and NSIA Afghanistan populations. Attested ADM3 covers 1,497 polygons across KGZ aiyl aimaks (NSC/HDX COD-AB + 2009/2022 census), KAZ rural okrugs (OSM + 1999/2009/2021 census), UZB mahallas/QFYs (OSM partial), and TJK jamoats (OSM 29 named jamoats; GADM4.1 TJK_3 excluded due to 360 unnamed 'n.a.' features). Turkmenistan and Afghanistan have no comprehensive public ADM3 boundary GIS; KGZ high-mountain uninhabited state parcels lack aiyl aimak names."
+      "reason": "Post-Soviet ADM1 (KAZ, UZB, KGZ, TJK, TKM) and Afghanistan ADM1 (CSO 2005, NSIA 2020, interpolated 2006–2019); post-Soviet ADM2 across KAZ, KGZ, TJK, TKM (1995–2022), and UZB (2015–2025) from official national statistical committees; Afghanistan ADM2 synthetic NSIA district projections cleared to unenumerated_boundaries_only. ADM3 covers KAZ rural okrugs (1999, 2009, 2021 censuses) and KGZ aiyl aimaks (2009, 2022 censuses) with strict interior log-interpolation only."
     }
   ]
 }

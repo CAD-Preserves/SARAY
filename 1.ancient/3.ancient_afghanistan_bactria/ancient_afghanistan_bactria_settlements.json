@@ -279,6 +279,9 @@
       66.8972
     ],
     "population": {
+      "480": 51000,
+      "500": 49500,
+      "550": 58000,
       "-2200": 5800,
       "-1800": 8400,
       "-1400": 11600,
@@ -289,14 +292,20 @@
       "-330": 54600
     },
     "sources": [
-      "HANDBOOK"
+      "HANDBOOK",
+      "SHK_S22_Litvinsky1996",
+      "SHK_S22_Maas2015"
     ],
     "other_names": [
       "Bactra",
       "Zariaspa"
     ],
     "evidence_basis": "Bala Hisar citadel (~120 ha inner enclosure) and vast irrigated Balkhab oasis capital of Bactria rising from Bronze/Yaz Iron Age town to the premier eastern Achaemenid satrapal metropolis (Bernard; Besenval & Marquis 2008; Ball 2019; Briant 2002).",
-    "viscount_project": "SARAY"
+    "viscount_project": "SARAY",
+    "_shock_years": [
+      480,
+      500
+    ]
   },
   "Cham Qal'a-Afghanistan": {
     "name": "Cham Qal'a",
@@ -1464,7 +1473,9 @@
       "200": 49200,
       "300": 32400,
       "400": 35600,
-      "500": 37200,
+      "480": 21500,
+      "500": 19800,
+      "550": 26400,
       "600": 38400,
       "632": 36200,
       "-329": 9500,
@@ -1473,14 +1484,20 @@
       "-100": 27800
     },
     "sources": [
-      "HANDBOOK"
+      "HANDBOOK",
+      "SHK_S22_Litvinsky1996",
+      "SHK_S22_Maas2015"
     ],
     "other_names": [
       "Begram",
       "Alexandria in the Caucasus"
     ],
     "evidence_basis": "Kushan summer capital at the Panjshir-Ghorband confluence (~80 ha fortified urban complex yielding the Roman-Indian-Chinese Begram Hoard; Ghirshman 1946; Mehendale 2001), raided c. 241 AD by Shapur I and still thriving when Xuanzang visited c. 630 AD.",
-    "viscount_project": "SARAY"
+    "viscount_project": "SARAY",
+    "_shock_years": [
+      480,
+      500
+    ]
   },
   "Nad-i Ali-Afghanistan": {
     "name": "Nad-i Ali",
@@ -7375,7 +7392,9 @@
       "200": 85500,
       "300": 74000,
       "400": 68500,
-      "500": 66000,
+      "480": 51000,
+      "500": 49500,
+      "550": 58000,
       "600": 64200,
       "632": 62400,
       "-539": 46500,
@@ -7385,14 +7404,20 @@
       "-100": 62000
     },
     "sources": [
-      "HANDBOOK"
+      "HANDBOOK",
+      "SHK_S22_Litvinsky1996",
+      "SHK_S22_Maas2015"
     ],
     "other_names": [
       "Balkh",
       "Zariaspa"
     ],
     "evidence_basis": "Capital of Achaemenid, Greco-Bactrian, and Kushan Bactria (~800 ha outer oasis ramparts enclosing a >1 km diameter fortified Bala Hissar and lower city; Bernard 2005; Canepa 2020; Farrokh 2023), peaking ~85k under Kushan Silk Road prosperity.",
-    "viscount_project": "SARAY"
+    "viscount_project": "SARAY",
+    "_shock_years": [
+      480,
+      500
+    ]
   },
   "Alexandria in Aria-Afghanistan": {
     "name": "Alexandria in Aria",

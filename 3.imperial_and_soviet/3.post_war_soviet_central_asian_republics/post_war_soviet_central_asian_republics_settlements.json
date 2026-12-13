@@ -8,7 +8,10 @@
       69.2797
     ],
     "population": {
-      "1959": 927000,
+      "1945": 700000,
+      "1950": 735000,
+      "1956": 778000,
+      "1959": 911930,
       "1970": 1385000,
       "1975": 1595000,
       "1979": 1780002,
@@ -16,7 +19,10 @@
       "1989": 2095525
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1956",
+      "W4_TsSU_1959",
+      "W4_CentralAsia_Evac"
     ],
     "other_names": [
       "Daskent",
@@ -25,7 +31,8 @@
       "Lithopolis",
       "TAS",
       "Ташкент"
-    ]
+    ],
+    "definition": "Tashkent city-proper municipal boundary"
   },
   "Almaty-Kazakhstan": {
     "name": "Almaty",
@@ -36,11 +43,18 @@
       76.8897
     ],
     "population": {
+      "1945": 315000,
+      "1950": 325000,
+      "1956": 330000,
+      "1959": 456615,
+      "1970": 729633,
       "1979": 909644,
       "1989": 1127884
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1956",
+      "W4_TsSU_1959"
     ],
     "foundation_year": 1854,
     "other_names": [
@@ -50,7 +64,8 @@
       "Almata",
       "Almati",
       "Алма-Ата"
-    ]
+    ],
+    "definition": "Alma-Ata (Almaty) city-proper municipal boundary"
   },
   "Astana-Kazakhstan": {
     "name": "Astana",
@@ -89,13 +104,18 @@
       74.5698
     ],
     "population": {
+      "1945": 135000,
+      "1950": 160000,
+      "1956": 190000,
       "1959": 223831,
       "1970": 430618,
       "1979": 532931,
       "1989": 610630
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1956",
+      "W4_TsSU_1959"
     ],
     "foundation_year": 1825,
     "other_names": [
@@ -104,7 +124,8 @@
       "Bischkek",
       "Bishkek osh",
       "Бишкек"
-    ]
+    ],
+    "definition": "Frunze (Bishkek) city-proper municipal boundary"
   },
   "Shymkent-Kazakhstan": {
     "name": "Shymkent",
@@ -139,7 +160,9 @@
       68.779
     ],
     "population": {
+      "1945": 108000,
       "1949": 114030,
+      "1956": 191000,
       "1959": 224242,
       "1970": 373885,
       "1979": 493528,
@@ -147,7 +170,9 @@
       "1991": 582400
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_TsSU_1956",
+      "W4_TsSU_1959"
     ],
     "foundation_year": 1924,
     "other_names": [
@@ -157,7 +182,8 @@
       "Douchanbe",
       "Douchanbé",
       "Душанбе"
-    ]
+    ],
+    "definition": "Stalinabad (Dushanbe) city-proper municipal boundary"
   },
   "Ashgabat-Turkmenistan": {
     "name": "Ashgabat",
@@ -168,6 +194,11 @@
       58.3261
     ],
     "population": {
+      "1945": 138000,
+      "1948": 132000,
+      "1949": 66700,
+      "1950": 95000,
+      "1956": 142000,
       "1959": 169935,
       "1970": 253118,
       "1979": 340875,
@@ -175,7 +206,10 @@
       "1991": 412200
     },
     "sources": [
-      "SARAY"
+      "SARAY",
+      "W4_Ashgabat_1948",
+      "W4_TsSU_1956",
+      "W4_TsSU_1959"
     ],
     "foundation_year": 1881,
     "other_names": [
@@ -185,7 +219,8 @@
       "Aschabad",
       "Aschabadas",
       "Ашхабад"
-    ]
+    ],
+    "definition": "Ashgabat city-proper municipal boundary"
   },
   "Namangan-Uzbekistan": {
     "name": "Namangan",
