@@ -67,3 +67,6 @@ _shared/sites_*/rasters/
 *.toc
 .DS_Store
 Thumbs.db
+
+# Generated audit outputs
+*_audit.json
